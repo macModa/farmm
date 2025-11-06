@@ -1,0 +1,1329 @@
+2025-11-06T17:07:43Z [INFO] Spawning terminal server process...
+2025-11-06T17:07:43Z [INFO] Running terminal server...
+2025-11-06T17:07:43Z [WARN] Tried to initialize the wayland data control protocol clipboard, but failed. Falling back to the X11 clipboard protocol. The error was: Unknown error while interacting with the clipboard: A required Wayland protocol (ext-data-control, or wlr-data-control version 1) is not supported by the compositor
+2025-11-06T17:07:43Z [INFO] Running app with windowing system: X11
+2025-11-06T17:07:44Z [WARN] Unable to find extension: VK_EXT_physical_device_drm
+2025-11-06T17:07:45Z [INFO] Unable to read user from secure storage: SecureStorageError(NotFound)
+2025-11-06T17:07:45Z [WARN] SQLite error 283 (A WAL mode database file was recovered): recovered 88 frames from WAL file /home/jesselee/.local/state/warp-terminal/warp.sqlite-wal
+2025-11-06T17:07:45Z [INFO] Connecting to SQLite database
+2025-11-06T17:07:45Z [INFO] Initializing crash reporting Some("linux_stable_release") with tag "v0.2025.10.29.08.12.stable_04"...
+2025-11-06T17:07:45Z [INFO] Starting warp with channel state ChannelState { channel: Stable, app_id: AppId { qualifier: "dev", organization: "warp", application_name: "Warp" }, additional_features: {}, firebase_api_key: "AIzaSyBdy3O3S9hrdayLJxJ7mriBR4qgUaUygAs", server_root_url: "https://app.warp.dev", ws_server_url: "wss://rtc.app.warp.dev/graphql/v2", session_sharing_server_url: Some("wss://sessions.app.warp.dev"), rudderstack_config: RudderStackConfig { write_key: "2iyG8S1RaV4XTX6SEypetFSEbLK", root_url: "https://warpianwzlfqdq.dataplane.rudderstack.com", ugc_write_key: "2uBazVfcqYBDYSOHnqSVx45GpTV" }, releases_base_url: "https://releases.warp.dev", sentry_url: "https://0195a81da0714f55a93ee4624825f9ec@o540343.ingest.sentry.io/5658526", logfile_name: "warp.log", telemetry_file_name: "warp.telemetry", show_autoupdate_menu_items: true } and version Some("v0.2025.10.29.08.12.stable_04")
+2025-11-06T17:07:45Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:07:45Z [INFO] Computing available system fonts
+2025-11-06T17:07:45Z [INFO] Loaded 26 font families
+2025-11-06T17:07:45Z [INFO] Initializing app services
+2025-11-06T17:07:45Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:07:45Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:07:45Z [INFO] Checking for update on channel stable_release. Update id is jfOPbWQ
+2025-11-06T17:07:45Z [INFO] Fetching channel versions (without changelogs) from Warp server
+2025-11-06T17:07:45Z [INFO] Initialized execution profile model with state: Unsynced
+2025-11-06T17:07:45Z [INFO] Loaded onnx classifier
+2025-11-06T17:07:45Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:07:45Z [INFO] dispatching global action for root_view:open_from_restored
+2025-11-06T17:07:45Z [WARN] Failed to retrieve initial request limit info: Failed to get access token for GraphQL request: Attempted to retrieve access token when user is logged out
+2025-11-06T17:07:45Z [INFO] fetching updated cloud objects
+2025-11-06T17:07:45Z [INFO] forcing sync of all objects
+2025-11-06T17:07:45Z [INFO] Received channel versions from Warp server: dev: ChannelVersion { version_info: VersionInfo { version: "v0.2025.11.06.08.12.dev_00", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2023.05.12.08.03.dev_00"), last_prominent_update: Some("v0.2025.03.05.08.02.dev_00"), is_rollback: None }, overrides: [] }; preview: ChannelVersion { version_info: VersionInfo { version: "v0.2025.10.29.08.12.preview_04", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2025.09.10.08.11.preview_01"), last_prominent_update: Some("v0.2025.09.17.08.11.preview_01"), is_rollback: None }, overrides: [] }; canary: ChannelVersion { version_info: VersionInfo { version: "v0.2022.09.29.08.08.canary_00", version_for_new_users: None, update_by: None, soft_cutoff: None, last_prominent_update: None, is_rollback: None }, overrides: [] }; beta: ChannelVersion { version_info: VersionInfo { version: "v0.2024.12.18.08.02.beta_00", version_for_new_users: None, update_by: None, soft_cutoff: None, last_prominent_update: None, is_rollback: None }, overrides: [] }; stable: ChannelVersion { version_info: VersionInfo { version: "v0.2025.10.29.08.12.stable_04", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2025.09.10.08.11.stable_01"), last_prominent_update: Some("v0.2025.10.22.08.13.stable_02"), is_rollback: None }, overrides: [] }
+2025-11-06T17:07:45Z [INFO] Enabled wgpu backends: Backends(NOOP | VULKAN | GL | METAL | DX12 | BROWSER_WEBGPU)
+2025-11-06T17:07:45Z [INFO] Available wgpu adapters (in priority order):
+2025-11-06T17:07:45Z [INFO] Cpu: llvmpipe (LLVM 19.1.7, 256 bits)
+	Backend: Vulkan
+	Driver: llvmpipe (Mesa 25.0.7-2 (LLVM 19.1.7))
+	Can present: true
+	Supported texture format: Some(Bgra8UnormSrgb)
+	Supported alpha mode: [PreMultiplied, Inherit]
+2025-11-06T17:07:45Z [INFO] Cpu: llvmpipe (LLVM 19.1.7, 256 bits)
+	Backend: Gl
+	Driver: Unknown (4.5 (Core Profile) Mesa 25.0.7-2)
+	Can present: true
+	Supported texture format: Some(Rgba8UnormSrgb)
+	Supported alpha mode: [Opaque]
+2025-11-06T17:07:45Z [INFO] Verifying adapter "llvmpipe (LLVM 19.1.7, 256 bits)" is valid...
+2025-11-06T17:07:46Z [INFO] Flushed telemetry events.
+2025-11-06T17:07:46Z [INFO] Successfully flushed events to rudder from disk
+2025-11-06T17:07:46Z [INFO] Using Vulkan Cpu (llvmpipe (LLVM 19.1.7, 256 bits)) for rendering new window.
+2025-11-06T17:07:46Z [INFO] get_workspaces_metadata_for_user: request failed with error Error polling for workspace metadata changes: Failed to get access token for GraphQL request: Attempted to retrieve access token when user is logged out. Trying again.
+2025-11-06T17:07:46Z [WARN] fetch_changed_objects: request failed with error Failed to get access token for GraphQL request: Attempted to retrieve access token when user is logged out. Trying again.
+2025-11-06T17:07:46Z [INFO] Already up to date with v0.2025.10.29.08.12.stable_04
+2025-11-06T17:07:46Z [INFO] No update available
+2025-11-06T17:07:46Z [INFO] window resized
+2025-11-06T17:07:46Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:07:46Z [INFO] active window changed: Some(WindowId(0))
+2025-11-06T17:07:46Z [INFO] dispatching global action for root_view:update_quake_mode_state
+2025-11-06T17:07:46Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:07:47Z [INFO] dispatching typed action: warp::auth::auth_view_body::AuthViewBodyAction::Signup
+2025-11-06T17:07:47Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:07:48Z [INFO] get_workspaces_metadata_for_user: request failed with error Error polling for workspace metadata changes: Failed to get access token for GraphQL request: Attempted to retrieve access token when user is logged out. Trying again.
+2025-11-06T17:07:48Z [INFO] fetching updated cloud objects
+2025-11-06T17:07:48Z [INFO] forcing sync of all objects
+2025-11-06T17:07:48Z [WARN] fetch_changed_objects: request failed with error Failed to get access token for GraphQL request: Attempted to retrieve access token when user is logged out. Trying again.
+2025-11-06T17:07:52Z [INFO] get_workspaces_metadata_for_user: request failed with error Error polling for workspace metadata changes: Failed to get access token for GraphQL request: Attempted to retrieve access token when user is logged out. Trying again.
+2025-11-06T17:07:53Z [INFO] fetching updated cloud objects
+2025-11-06T17:07:53Z [INFO] forcing sync of all objects
+2025-11-06T17:07:53Z [WARN] fetch_changed_objects: request failed with error Failed to get access token for GraphQL request: Attempted to retrieve access token when user is logged out. Trying again.
+2025-11-06T17:07:56Z [INFO] active window changed: None
+2025-11-06T17:07:56Z [INFO] dispatching global action for root_view:update_quake_mode_state
+2025-11-06T17:07:56Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:08:01Z [INFO] fetching updated cloud objects
+2025-11-06T17:08:01Z [INFO] forcing sync of all objects
+2025-11-06T17:08:01Z [WARN] fetch_changed_objects: request failed with error Failed to get access token for GraphQL request: Attempted to retrieve access token when user is logged out. Retries exhausted.
+2025-11-06T17:08:02Z [INFO] get_workspaces_metadata_for_user: request failed with error Error polling for workspace metadata changes: Failed to get access token for GraphQL request: Attempted to retrieve access token when user is logged out. Retries exhausted.
+2025-11-06T17:08:03Z [INFO] received url Url { scheme: "warp", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("auth")), port: None, path: "/desktop_redirect", query: Some("refresh_token=AMf-vBxZlx3QAO8wzp2mWIVththvrFT72jTbnlr-_NM9fqu52U8RYtV0U-lU98K6xFkPcM6a1q9zZf5ncWNCyD8rJh6MyJD9y5S5qxoEs1QzWjeXnUZ4pHarzS4fkFXgp0tBNTlRi12t4q6fmD5kRHLQ9vOecTV8TIaBWFLyWLxNrVijA5STuXk6dTYT3mNUMt9IVEEJbhnvZ9PSHlzk9SA5yQKudspg6byMD0DyryvZu85ODhwOcoMiVlAxtmcUym2tLF2O0xMCAdPUr5zQWRvKdRdIazBaJF1NpyIAX_9I1YhjfJsS57B-7cGx8x8gWXrNUcsJU4w4cvIZgy2fECc6hGdhv_p2yhBdhXhochP4ArJrEKsN0QHDDdjjEqXS0CKweLOLiGzvGUFtSO2-h9mXo3a618EP6Tx5JBqtesfRNJcqtet5WQP9KX9FNFDk3i2Px06jpULk&is_onboarded=false&user_uid=ovlMGHi98Rhin6vBqehTe49Eb0z1&deleted_anonymous_user=false&state=1b0ce706-4e96-4187-abd6-83db12ad05c2"), fragment: None }
+2025-11-06T17:08:03Z [INFO] Dispatched auth url to window 0
+2025-11-06T17:08:03Z [INFO] dispatching action for "root_view:handle_incoming_auth_url"
+2025-11-06T17:08:03Z [INFO] active window changed: Some(WindowId(0))
+2025-11-06T17:08:03Z [INFO] dispatching global action for root_view:update_quake_mode_state
+2025-11-06T17:08:03Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:08:04Z [INFO] Opting first-time user into cloud preferences
+2025-11-06T17:08:04Z [INFO] fetching updated cloud objects
+2025-11-06T17:08:04Z [INFO] Settings sync enabled setting changed. Resyncing cloud preferences. Force cloud to match local: Yes
+2025-11-06T17:08:04Z [INFO] Checking for update on channel stable_release. Update id is DxgBwzP
+2025-11-06T17:08:04Z [INFO] Fetching channel versions (without changelogs) from Warp server
+2025-11-06T17:08:04Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:08:04Z [INFO] Reconstructing database, but it already exists
+2025-11-06T17:08:04Z [INFO] Connecting to SQLite database
+2025-11-06T17:08:04Z [INFO] SQLite Writer is resumed
+2025-11-06T17:08:04Z [INFO] Received channel versions from Warp server: dev: ChannelVersion { version_info: VersionInfo { version: "v0.2025.11.06.08.12.dev_00", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2023.05.12.08.03.dev_00"), last_prominent_update: Some("v0.2025.03.05.08.02.dev_00"), is_rollback: None }, overrides: [] }; preview: ChannelVersion { version_info: VersionInfo { version: "v0.2025.10.29.08.12.preview_04", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2025.09.10.08.11.preview_01"), last_prominent_update: Some("v0.2025.09.17.08.11.preview_01"), is_rollback: None }, overrides: [] }; canary: ChannelVersion { version_info: VersionInfo { version: "v0.2022.09.29.08.08.canary_00", version_for_new_users: None, update_by: None, soft_cutoff: None, last_prominent_update: None, is_rollback: None }, overrides: [] }; beta: ChannelVersion { version_info: VersionInfo { version: "v0.2024.12.18.08.02.beta_00", version_for_new_users: None, update_by: None, soft_cutoff: None, last_prominent_update: None, is_rollback: None }, overrides: [] }; stable: ChannelVersion { version_info: VersionInfo { version: "v0.2025.10.29.08.12.stable_04", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2025.09.10.08.11.stable_01"), last_prominent_update: Some("v0.2025.10.22.08.13.stable_02"), is_rollback: None }, overrides: [] }
+2025-11-06T17:08:05Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:08:06Z [INFO] Not opting existing user into cloud preferences
+2025-11-06T17:08:06Z [INFO] User has no synced privacy settings.
+2025-11-06T17:08:06Z [INFO] Already up to date with v0.2025.10.29.08.12.stable_04
+2025-11-06T17:08:06Z [INFO] No update available
+2025-11-06T17:08:06Z [INFO] Ensuring no duplicate cloud prefs
+2025-11-06T17:08:06Z [INFO] Initial load complete, syncing cloud preferences. Force cloud to match local: Yes
+2025-11-06T17:08:06Z [INFO] Waiting to sync legacy cloud preference with storage key CrashReportingEnabled until it is explicitly set
+2025-11-06T17:08:06Z [INFO] Waiting to sync legacy cloud preference with storage key TelemetryEnabled until it is explicitly set
+2025-11-06T17:08:06Z [INFO] Warp Drive privacy preferences are not set, updating them to match legacy user settings.
+2025-11-06T17:08:06Z [INFO] Attempting to start websocket connection in CloudObjects::Listener
+2025-11-06T17:08:06Z [INFO] Ensuring no duplicate cloud prefs
+2025-11-06T17:08:06Z [INFO] Initial load complete, syncing cloud preferences. Force cloud to match local: No
+2025-11-06T17:08:06Z [INFO] Updating local preference with storage key InputBoxTypeSetting and value "Universal" to match cloud preference
+2025-11-06T17:08:06Z [INFO] Updating local preference with storage key IsSettingsSyncEnabled and value true to match cloud preference
+2025-11-06T17:08:06Z [INFO] Updating local preference with storage key NextCommandSuggestionsUpgradeBannerNumTimesShownThisPeriod and value 0 to match cloud preference
+2025-11-06T17:08:06Z [INFO] Updating local preference with storage key ShouldAddAgentModeChip and value false to match cloud preference
+2025-11-06T17:08:06Z [INFO] Updating local preference with storage key CrashReportingEnabled and value true to match cloud preference
+2025-11-06T17:08:06Z [INFO] Updating local preference with storage key AIRequestQuotaInfoSetting and value {"cycle_history":[{"banner_state":{"dismissed":false},"end_date":"2025-12-07T17:04:09.114565Z","was_quota_exceeded":false}]} to match cloud preference
+2025-11-06T17:08:06Z [INFO] Updating local preference with storage key DidShowCodeLaunchModal and value true to match cloud preference
+2025-11-06T17:08:06Z [INFO] Updating local preference with storage key TelemetryEnabled and value true to match cloud preference
+2025-11-06T17:08:06Z [INFO] Warp Drive privacy preferences are set, using those for telemetry and crash reporting
+2025-11-06T17:08:06Z [INFO] Warp Drive privacy preferences are set, using those for telemetry and crash reporting
+2025-11-06T17:08:06Z [WARN] Tried to render share modal without a model
+2025-11-06T17:08:06Z [WARN] SuggestedAgentModeWorkflowModal has not been initialized
+2025-11-06T17:08:06Z [WARN] No alert dialog was set for the native modal
+2025-11-06T17:08:06Z [WARN] Unexpectedly missing document for Warp Drive client ID Client-c84e80c7-07fd-4da9-8926-c886f32518ce
+2025-11-06T17:08:06Z [WARN] Unexpectedly missing document for Warp Drive client ID Client-82c74882-508c-4a6f-9820-14d4ef814915
+2025-11-06T17:08:06Z [WARN] Unexpectedly missing document for Warp Drive client ID Client-e745f441-a6ff-42e7-bf86-7961dc42b7f1
+2025-11-06T17:08:06Z [WARN] Unexpectedly missing document for Warp Drive client ID Client-28806055-0311-437f-ac89-cd8b69bffa85
+2025-11-06T17:08:06Z [WARN] Unexpectedly missing document for Warp Drive client ID Client-1b8f7bc3-0524-4d97-9b6e-982412a580bc
+2025-11-06T17:08:06Z [WARN] Unexpectedly missing document for Warp Drive client ID Client-7505b472-047f-4685-bb7e-02e294cea846
+2025-11-06T17:08:06Z [WARN] Unexpectedly missing document for Warp Drive client ID Client-2925541b-eb38-4488-85ff-908a6ebb7c11
+2025-11-06T17:08:06Z [WARN] Unexpectedly missing document for Warp Drive client ID Client-ecf09e2f-3fe1-4d9a-80a7-e58e9d0fc134
+2025-11-06T17:08:06Z [INFO] Websocket is ready. Getting latest set of updated objects from CloudObjects::Listener
+2025-11-06T17:08:06Z [INFO] fetching updated cloud objects
+2025-11-06T17:08:07Z [INFO] Updating local preference with storage key ShouldAddAgentModeChip and value false to match cloud preference
+2025-11-06T17:08:07Z [INFO] Updating local preference with storage key IsSettingsSyncEnabled and value true to match cloud preference
+2025-11-06T17:08:07Z [INFO] Updating local preference with storage key AIRequestQuotaInfoSetting and value {"cycle_history":[{"banner_state":{"dismissed":false},"end_date":"2025-12-07T17:04:09.114565Z","was_quota_exceeded":false}]} to match cloud preference
+2025-11-06T17:08:07Z [INFO] Updating local preference with storage key CrashReportingEnabled and value true to match cloud preference
+2025-11-06T17:08:07Z [INFO] Updating local preference with storage key DidShowCodeLaunchModal and value true to match cloud preference
+2025-11-06T17:08:07Z [INFO] Updating local preference with storage key NextCommandSuggestionsUpgradeBannerNumTimesShownThisPeriod and value 0 to match cloud preference
+2025-11-06T17:08:07Z [INFO] Updating local preference with storage key TelemetryEnabled and value true to match cloud preference
+2025-11-06T17:08:07Z [INFO] Updating local preference with storage key InputBoxTypeSetting and value "Universal" to match cloud preference
+2025-11-06T17:08:07Z [INFO] notifying view observers and updating windows for timer id 1
+2025-11-06T17:08:10Z [INFO] dispatching typed action: warp::workspace::action::WorkspaceAction::AddTab
+2025-11-06T17:08:10Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:08:10Z [WARN] Action HandleFocusChange was dispatched, but no view handled it
+2025-11-06T17:08:10Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:08:10Z [WARN] Tried to update block filter query without active_filter_editor_block_index set
+2025-11-06T17:08:10Z [INFO] Starting shell /bin/bash
+2025-11-06T17:08:10Z [INFO] Successfully spawned tty with pid: 4638
+2025-11-06T17:08:10Z [INFO] Successfully spawned child bash process with pid 4638
+2025-11-06T17:08:10Z [WARN] Tried to render share modal without a model
+2025-11-06T17:08:11Z [INFO] notifying view observers and updating windows for timer id 2
+2025-11-06T17:08:11Z [INFO] Received InitShell hook
+2025-11-06T17:08:11Z [INFO] Received CommandFinished hook
+2025-11-06T17:08:11Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:08:11Z [INFO] Block finished with new state DoneWithNoExecution
+2025-11-06T17:08:11Z [INFO] Incrementing stage from WarpInput to ScriptExecution
+2025-11-06T17:08:11Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:08:11Z [INFO] Received Precmd hook
+2025-11-06T17:08:12Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:08:12Z [INFO] Received Bootstrapped hook
+2025-11-06T17:08:12Z [INFO] Configured typeahead mode as ShellReported
+2025-11-06T17:08:12Z [INFO] Received CommandFinished hook
+2025-11-06T17:08:12Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:08:12Z [INFO] Block finished with new state DoneWithNoExecution
+2025-11-06T17:08:12Z [INFO] Incrementing stage from Bootstrapped to PostBootstrapPrecmd
+2025-11-06T17:08:12Z [INFO] creating a local executor!
+2025-11-06T17:08:12Z [INFO] Parsed shell version string: Some([Number(5), Number(2), Number(37), Number(1), Text("release")])
+2025-11-06T17:08:12Z [INFO] Shell is bootstrapped with session_id SessionId(176244889121628)
+2025-11-06T17:08:12Z [INFO] No history file found for shell bash, starting with empty history
+2025-11-06T17:08:12Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:08:12Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:08:12Z [INFO] Received Precmd hook
+2025-11-06T17:08:12Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:08:12Z [INFO] Received InputBuffer hook
+2025-11-06T17:08:15Z [INFO] notifying view observers and updating windows for timer id 3
+2025-11-06T17:08:16Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:08:16Z [INFO] Flushed telemetry events.
+2025-11-06T17:08:16Z [INFO] notifying view observers and updating windows for timer id 5
+2025-11-06T17:08:17Z [INFO] dispatching typed action: warp::workspace::action::WorkspaceAction::CloseTab(0)
+2025-11-06T17:08:17Z [INFO] storing data for closed tab
+2025-11-06T17:08:17Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:08:17Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:08:17Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:08:18Z [INFO] notifying view observers and updating windows for timer id 7
+2025-11-06T17:08:19Z [INFO] notifying view observers and updating windows for timer id 17
+2025-11-06T17:08:19Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::OpenInputContextMenu { position: Vector2F(<53.333332, 8>) }
+2025-11-06T17:08:20Z [INFO] notifying view observers and updating windows for timer id 18
+2025-11-06T17:08:21Z [INFO] dispatching typed action: warp::menu::MenuAction::Close(true)
+2025-11-06T17:08:21Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::InputContextMenuItem(Paste)
+2025-11-06T17:08:21Z [INFO] Unable to read HTML from clipboard: ContentNotAvailable - "The clipboard contents were not available in the requested format or the clipboard is empty.", falling back to plaintext.
+2025-11-06T17:08:21Z [INFO] dispatching typed action: warp::menu::MenuAction::Select(Index { row: 0, item: 0 })
+2025-11-06T17:08:21Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Begin { position: DisplayPointAndClampDirection { point: DisplayPoint(Point { row: 0, column: 88 }), clamp_direction: Up }, add: false })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::ClearParentSelections
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Focus
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:08:27Z [INFO] notifying view observers and updating windows for timer id 23
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 88 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 88 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 87 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 85 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 82 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 80 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 78 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 76 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 72 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 70 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 68 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 66 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 65 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 62 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 60 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 59 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 57 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 56 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 55 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 52 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 51 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 49 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 47 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 47 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 45 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 44 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 42 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 41 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 40 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 39 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 38 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 37 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 36 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 35 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 34 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 33 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 32 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 31 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 30 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 29 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 29 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 28 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 28 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 26 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 26 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 25 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 24 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 23 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 23 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 22 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 21 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 21 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 20 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 20 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 19 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 19 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 19 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 18 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 18 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 17 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 17 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 17 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 16 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 16 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 16 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 15 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 15 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 14 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 14 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 14 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 13 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 13 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 13 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 12 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 12 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 11 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 11 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 10 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 9 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 8 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 7 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 7 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 6 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 6 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 5 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 5 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 5 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 4 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 4 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 4 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 3 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 3 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 3 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 2 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 2 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 2 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 1 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 1 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 1 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 1 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Update { position: DisplayPoint(Point { row: 0, column: 0 }), scroll_position: Vector2F(<0, 0>) })
+2025-11-06T17:08:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(End)
+2025-11-06T17:08:28Z [INFO] notifying view observers and updating windows for timer id 24
+2025-11-06T17:08:29Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:08:34Z [INFO] active window changed: None
+2025-11-06T17:08:34Z [INFO] dispatching global action for root_view:update_quake_mode_state
+2025-11-06T17:08:34Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:08:34Z [INFO] notifying view observers and updating windows for timer id 25
+2025-11-06T17:08:46Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:08:46Z [INFO] Flushed telemetry events.
+2025-11-06T17:09:14Z [INFO] active window changed: Some(WindowId(0))
+2025-11-06T17:09:14Z [INFO] dispatching global action for root_view:update_quake_mode_state
+2025-11-06T17:09:14Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:09:15Z [INFO] notifying view observers and updating windows for timer id 26
+2025-11-06T17:09:15Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:09:16Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::OpenInputContextMenu { position: Vector2F(<62.333332, 0>) }
+2025-11-06T17:09:16Z [INFO] notifying view observers and updating windows for timer id 28
+2025-11-06T17:09:16Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:09:16Z [INFO] Flushed telemetry events.
+2025-11-06T17:09:16Z [INFO] notifying view observers and updating windows for timer id 29
+2025-11-06T17:09:18Z [INFO] dispatching typed action: warp::menu::MenuAction::Close(true)
+2025-11-06T17:09:18Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::InputContextMenuItem(Paste)
+2025-11-06T17:09:18Z [INFO] dispatching typed action: warp::menu::MenuAction::Select(Index { row: 0, item: 0 })
+2025-11-06T17:09:18Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:09:19Z [INFO] notifying view observers and updating windows for timer id 30
+2025-11-06T17:09:19Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:09:20Z [WARN] Unexpectedly missing document for Warp Drive client ID Client-59f39968-0136-4334-93e6-ea61fae7be97
+2025-11-06T17:09:20Z [INFO] Received ObjectContentChanged message in CloudObjects::Listener
+2025-11-06T17:09:20Z [INFO] in memory revision is greater or equal to metadata from update, ignoring
+2025-11-06T17:09:21Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Enter
+2025-11-06T17:09:21Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:09:22Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:09:22Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:09:22Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:09:23Z [INFO] notifying view observers and updating windows for timer id 33
+2025-11-06T17:09:23Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:09:31Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:09:43Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(Begin { point: BlockListPoint { row: Lines(OrderedFloat(141.01490539312363)), column: 146 }, side: Right, selection_type: Simple, position: Vector2F(<1191, 680>) })
+2025-11-06T17:09:43Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseDown(None))
+2025-11-06T17:09:43Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::CloseContextMenu
+2025-11-06T17:09:43Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(End)
+2025-11-06T17:09:43Z [INFO] dispatching typed action: warp::ai::blocklist::inline_action::requested_command::RequestedCommandViewAction::Accept
+2025-11-06T17:09:43Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:09:43Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:09:43Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:09:43Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:09:43Z [INFO] Received Preexec hook
+2025-11-06T17:09:43Z [INFO] Received CommandFinished hook
+2025-11-06T17:09:43Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:09:43Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:09:44Z [INFO] Received Precmd hook
+2025-11-06T17:09:44Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:09:44Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:09:44Z [INFO] Received InputBuffer hook
+2025-11-06T17:09:46Z [INFO] notifying view observers and updating windows for timer id 101
+2025-11-06T17:09:46Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(Begin { point: BlockListPoint { row: Lines(OrderedFloat(143.69990676641464)), column: 139 }, side: Right, selection_type: Simple, position: Vector2F(<1134, 626>) })
+2025-11-06T17:09:46Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseDown(None))
+2025-11-06T17:09:46Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::CloseContextMenu
+2025-11-06T17:09:46Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:09:46Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(End)
+2025-11-06T17:09:46Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::ToggleAutoexecuteMode
+2025-11-06T17:09:46Z [INFO] Flushed telemetry events.
+2025-11-06T17:09:47Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:09:47Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:09:53Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:09:53Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:09:54Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:10:00Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:10:00Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:10:00Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:10:16Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:10:16Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:10:16Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:10:17Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:10:17Z [INFO] Flushed telemetry events.
+2025-11-06T17:10:35Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:10:35Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:10:36Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:10:47Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:10:47Z [INFO] Flushed telemetry events.
+2025-11-06T17:11:01Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:11:01Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:11:01Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:11:17Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:11:17Z [INFO] Flushed telemetry events.
+2025-11-06T17:11:41Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:11:41Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:11:41Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:11:44Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:11:47Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:11:47Z [INFO] Flushed telemetry events.
+2025-11-06T17:11:56Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:11:56Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:11:56Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:11:56Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:11:56Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:11:56Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:12:15Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:12:15Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:12:15Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:12:15Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:12:17Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:12:17Z [INFO] Flushed telemetry events.
+2025-11-06T17:12:21Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:12:21Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:12:21Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:12:21Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:12:38Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:12:39Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:12:39Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:12:39Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:12:43Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:12:43Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:12:43Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:12:43Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:12:47Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:12:48Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:12:48Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:12:48Z [INFO] Flushed telemetry events.
+2025-11-06T17:12:48Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:12:48Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:12:48Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:12:48Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:12:55Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:12:55Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:12:55Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:12:55Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:13:05Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:13:05Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:13:05Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:13:11Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:13:11Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:13:11Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:13:11Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:13:18Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:13:18Z [INFO] Flushed telemetry events.
+2025-11-06T17:13:20Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:13:20Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:13:23Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:13:49Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:13:49Z [INFO] Flushed telemetry events.
+2025-11-06T17:13:53Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:13:53Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:13:53Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:13:53Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:13:58Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:13:58Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:14:03Z [INFO] dispatching typed action: warp::ai::blocklist::prompt::conversation_manager::ConversationManagerAction::ToggleTodoPopup
+2025-11-06T17:14:03Z [INFO] notifying view observers and updating windows for timer id 995
+2025-11-06T17:14:07Z [INFO] dispatching typed action: warp::ai::agent::todos::popup::AgentTodosPopupAction::ClosePopup
+2025-11-06T17:14:07Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::EndResizing
+2025-11-06T17:14:07Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:14:09Z [INFO] notifying view observers and updating windows for timer id 1018
+2025-11-06T17:14:19Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:14:19Z [INFO] Flushed telemetry events.
+2025-11-06T17:14:44Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:14:44Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:14:44Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:14:49Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:14:49Z [INFO] Flushed telemetry events.
+2025-11-06T17:14:51Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:14:51Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:14:51Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:14:57Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:14:57Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:15:19Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:15:19Z [INFO] Flushed telemetry events.
+2025-11-06T17:15:42Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:15:42Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:15:42Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:15:47Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:15:47Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:15:49Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:15:50Z [INFO] Flushed telemetry events.
+2025-11-06T17:16:20Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:16:20Z [INFO] Flushed telemetry events.
+2025-11-06T17:16:44Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:16:44Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:16:45Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:16:50Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:16:50Z [INFO] Flushed telemetry events.
+2025-11-06T17:16:51Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:16:51Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:16:51Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:16:56Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:16:56Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:16:56Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:17:16Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:17:16Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:17:16Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:17:20Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:17:20Z [INFO] Flushed telemetry events.
+2025-11-06T17:17:34Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:17:34Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:17:35Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:17:43Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:17:43Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:17:43Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:17:45Z [INFO] Checking for update on channel stable_release. Update id is yd7ZCq6
+2025-11-06T17:17:45Z [INFO] Fetching channel versions (without changelogs) from Warp server
+2025-11-06T17:17:46Z [INFO] Received channel versions from Warp server: dev: ChannelVersion { version_info: VersionInfo { version: "v0.2025.11.06.08.12.dev_00", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2023.05.12.08.03.dev_00"), last_prominent_update: Some("v0.2025.03.05.08.02.dev_00"), is_rollback: None }, overrides: [] }; preview: ChannelVersion { version_info: VersionInfo { version: "v0.2025.10.29.08.12.preview_04", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2025.09.10.08.11.preview_01"), last_prominent_update: Some("v0.2025.09.17.08.11.preview_01"), is_rollback: None }, overrides: [] }; canary: ChannelVersion { version_info: VersionInfo { version: "v0.2022.09.29.08.08.canary_00", version_for_new_users: None, update_by: None, soft_cutoff: None, last_prominent_update: None, is_rollback: None }, overrides: [] }; beta: ChannelVersion { version_info: VersionInfo { version: "v0.2024.12.18.08.02.beta_00", version_for_new_users: None, update_by: None, soft_cutoff: None, last_prominent_update: None, is_rollback: None }, overrides: [] }; stable: ChannelVersion { version_info: VersionInfo { version: "v0.2025.10.29.08.12.stable_04", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2025.09.10.08.11.stable_01"), last_prominent_update: Some("v0.2025.10.22.08.13.stable_02"), is_rollback: None }, overrides: [] }
+2025-11-06T17:17:46Z [INFO] Already up to date with v0.2025.10.29.08.12.stable_04
+2025-11-06T17:17:46Z [INFO] No update available
+2025-11-06T17:17:48Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:17:48Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:17:50Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:17:51Z [INFO] Flushed telemetry events.
+2025-11-06T17:18:21Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:18:21Z [INFO] Flushed telemetry events.
+2025-11-06T17:18:44Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:18:44Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:18:44Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:18:48Z [INFO] fetching updated cloud objects
+2025-11-06T17:18:48Z [INFO] forcing sync of all objects
+2025-11-06T17:18:48Z [INFO] Updating local preference with storage key ShouldAddAgentModeChip and value false to match cloud preference
+2025-11-06T17:18:48Z [INFO] Updating local preference with storage key IsSettingsSyncEnabled and value true to match cloud preference
+2025-11-06T17:18:48Z [INFO] Updating local preference with storage key AIRequestQuotaInfoSetting and value {"cycle_history":[{"banner_state":{"dismissed":false},"end_date":"2025-12-07T17:04:09.114565Z","was_quota_exceeded":false}]} to match cloud preference
+2025-11-06T17:18:48Z [INFO] Updating local preference with storage key CrashReportingEnabled and value true to match cloud preference
+2025-11-06T17:18:48Z [INFO] Updating local preference with storage key DidShowCodeLaunchModal and value true to match cloud preference
+2025-11-06T17:18:48Z [INFO] Updating local preference with storage key NextCommandSuggestionsUpgradeBannerNumTimesShownThisPeriod and value 0 to match cloud preference
+2025-11-06T17:18:48Z [INFO] Updating local preference with storage key TelemetryEnabled and value true to match cloud preference
+2025-11-06T17:18:48Z [INFO] Updating local preference with storage key InputBoxTypeSetting and value "Universal" to match cloud preference
+2025-11-06T17:18:48Z [INFO] Updating local preference with storage key EnteredAgentModeNumTimes and value 1 to match cloud preference
+2025-11-06T17:18:51Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:18:51Z [INFO] Flushed telemetry events.
+2025-11-06T17:18:54Z [INFO] Not opting existing user into cloud preferences
+2025-11-06T17:18:54Z [INFO] Ensuring no duplicate cloud prefs
+2025-11-06T17:18:54Z [INFO] Initial load complete, syncing cloud preferences. Force cloud to match local: No
+2025-11-06T17:18:54Z [INFO] Updating local preference with storage key InputBoxTypeSetting and value "Universal" to match cloud preference
+2025-11-06T17:18:54Z [INFO] Updating local preference with storage key IsSettingsSyncEnabled and value true to match cloud preference
+2025-11-06T17:18:54Z [INFO] Updating local preference with storage key NextCommandSuggestionsUpgradeBannerNumTimesShownThisPeriod and value 0 to match cloud preference
+2025-11-06T17:18:54Z [INFO] Updating local preference with storage key ShouldAddAgentModeChip and value false to match cloud preference
+2025-11-06T17:18:54Z [INFO] Updating local preference with storage key CrashReportingEnabled and value true to match cloud preference
+2025-11-06T17:18:54Z [INFO] Updating local preference with storage key EnteredAgentModeNumTimes and value 1 to match cloud preference
+2025-11-06T17:18:54Z [INFO] Updating local preference with storage key AIRequestQuotaInfoSetting and value {"cycle_history":[{"banner_state":{"dismissed":false},"end_date":"2025-12-07T17:04:09.114565Z","was_quota_exceeded":false}]} to match cloud preference
+2025-11-06T17:18:54Z [INFO] Updating local preference with storage key DidShowCodeLaunchModal and value true to match cloud preference
+2025-11-06T17:18:54Z [INFO] Updating local preference with storage key TelemetryEnabled and value true to match cloud preference
+2025-11-06T17:18:54Z [INFO] Warp Drive privacy preferences are set, using those for telemetry and crash reporting
+2025-11-06T17:18:54Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:18:54Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:18:54Z [INFO] Received Preexec hook
+2025-11-06T17:18:54Z [INFO] Received CommandFinished hook
+2025-11-06T17:18:54Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:18:54Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:18:54Z [INFO] Received Precmd hook
+2025-11-06T17:18:54Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:18:55Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:18:55Z [INFO] Received InputBuffer hook
+2025-11-06T17:19:21Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:19:21Z [INFO] Flushed telemetry events.
+2025-11-06T17:19:45Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:19:45Z [WARN] Failed to load file. IOError(Os { code: 2, kind: NotFound, message: "No such file or directory" })
+2025-11-06T17:19:45Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:19:51Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:19:51Z [INFO] Flushed telemetry events.
+2025-11-06T17:20:05Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:20:21Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:20:22Z [INFO] Flushed telemetry events.
+2025-11-06T17:20:25Z [INFO] notifying view observers and updating windows for timer id 2412
+2025-11-06T17:20:51Z [INFO] notifying view observers and updating windows for timer id 2419
+2025-11-06T17:20:51Z [INFO] notifying view observers and updating windows for timer id 2420
+2025-11-06T17:20:52Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:20:52Z [INFO] Flushed telemetry events.
+2025-11-06T17:20:54Z [INFO] active window changed: None
+2025-11-06T17:20:54Z [INFO] dispatching global action for root_view:update_quake_mode_state
+2025-11-06T17:20:54Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:20:55Z [INFO] notifying view observers and updating windows for timer id 2421
+2025-11-06T17:21:22Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:21:22Z [INFO] Flushed telemetry events.
+2025-11-06T17:21:52Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:21:52Z [INFO] Flushed telemetry events.
+2025-11-06T17:22:22Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:22:22Z [INFO] Flushed telemetry events.
+2025-11-06T17:22:52Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:22:52Z [INFO] Flushed telemetry events.
+2025-11-06T17:22:56Z [INFO] Websocket for CloudObjects::Listener is done; restarting after 0s.
+2025-11-06T17:22:56Z [INFO] Attempting to start websocket connection in CloudObjects::Listener
+2025-11-06T17:22:57Z [INFO] Websocket is ready. Getting latest set of updated objects from CloudObjects::Listener
+2025-11-06T17:22:57Z [INFO] fetching updated cloud objects
+2025-11-06T17:23:22Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:23:22Z [INFO] Flushed telemetry events.
+2025-11-06T17:23:41Z [INFO] active window changed: Some(WindowId(0))
+2025-11-06T17:23:41Z [INFO] dispatching global action for root_view:update_quake_mode_state
+2025-11-06T17:23:41Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:23:42Z [INFO] notifying view observers and updating windows for timer id 2423
+2025-11-06T17:23:42Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:23:43Z [INFO] notifying view observers and updating windows for timer id 2425
+2025-11-06T17:23:43Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::OpenInputContextMenu { position: Vector2F(<39.333332, 3>) }
+2025-11-06T17:23:44Z [INFO] notifying view observers and updating windows for timer id 2426
+2025-11-06T17:23:46Z [INFO] dispatching typed action: warp::menu::MenuAction::Close(true)
+2025-11-06T17:23:46Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::InputContextMenuItem(Paste)
+2025-11-06T17:23:46Z [INFO] Unable to read HTML from clipboard: ContentNotAvailable - "The clipboard contents were not available in the requested format or the clipboard is empty.", falling back to plaintext.
+2025-11-06T17:23:46Z [INFO] dispatching typed action: warp::menu::MenuAction::Select(Index { row: 0, item: 0 })
+2025-11-06T17:23:46Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:23:47Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:23:52Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:23:52Z [INFO] Flushed telemetry events.
+2025-11-06T17:23:55Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Enter
+2025-11-06T17:23:55Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:23:55Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:23:55Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:23:56Z [INFO] Received Preexec hook
+2025-11-06T17:23:56Z [INFO] Received CommandFinished hook
+2025-11-06T17:23:56Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:23:56Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:23:56Z [INFO] Received Precmd hook
+2025-11-06T17:23:56Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:23:56Z [WARN] failed to get git_branches_for_command_corrections
+2025-11-06T17:23:56Z [INFO] Received InputBuffer hook
+2025-11-06T17:23:59Z [INFO] notifying view observers and updating windows for timer id 2428
+2025-11-06T17:24:02Z [INFO] notifying view observers and updating windows for timer id 2430
+2025-11-06T17:24:06Z [INFO] active window changed: None
+2025-11-06T17:24:06Z [INFO] dispatching global action for root_view:update_quake_mode_state
+2025-11-06T17:24:06Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:24:06Z [INFO] notifying view observers and updating windows for timer id 2431
+2025-11-06T17:24:07Z [INFO] notifying view observers and updating windows for timer id 2432
+2025-11-06T17:24:20Z [INFO] notifying view observers and updating windows for timer id 2433
+2025-11-06T17:24:22Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:24:22Z [INFO] Flushed telemetry events.
+2025-11-06T17:24:53Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:24:53Z [INFO] Flushed telemetry events.
+2025-11-06T17:25:16Z [INFO] active window changed: Some(WindowId(0))
+2025-11-06T17:25:16Z [INFO] dispatching global action for root_view:update_quake_mode_state
+2025-11-06T17:25:16Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:25:18Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::InsertSuggestedAgentModeQuery
+2025-11-06T17:25:18Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:25:18Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:25:18Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:25:19Z [INFO] Updating cloud preference with storage key EnteredAgentModeNumTimes to value 2
+2025-11-06T17:25:19Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:25:19Z [INFO] notifying view observers and updating windows for timer id 2435
+2025-11-06T17:25:19Z [WARN] Failed to save AI Document to Warp Drive. Skipping
+2025-11-06T17:25:20Z [INFO] Received ObjectContentChanged message in CloudObjects::Listener
+2025-11-06T17:25:20Z [INFO] in memory revision is greater or equal to metadata from update, ignoring
+2025-11-06T17:25:23Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:25:23Z [INFO] Flushed telemetry events.
+2025-11-06T17:25:45Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(Begin { point: BlockListPoint { row: Lines(OrderedFloat(393.5323818922043)), column: 147 }, side: Left, selection_type: Simple, position: Vector2F(<1195, 679>) })
+2025-11-06T17:25:45Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseDown(None))
+2025-11-06T17:25:45Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::CloseContextMenu
+2025-11-06T17:25:45Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(End)
+2025-11-06T17:25:45Z [INFO] dispatching typed action: warp::ai::blocklist::inline_action::requested_command::RequestedCommandViewAction::Accept
+2025-11-06T17:25:45Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:25:45Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:25:45Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:25:45Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:25:45Z [INFO] Received Preexec hook
+2025-11-06T17:25:46Z [INFO] notifying view observers and updating windows for timer id 2465
+2025-11-06T17:25:46Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:25:47Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(Begin { point: BlockListPoint { row: Lines(OrderedFloat(393.34238135814667)), column: 33 }, side: Left, selection_type: Simple, position: Vector2F(<285, 608>) })
+2025-11-06T17:25:47Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseDown(None))
+2025-11-06T17:25:47Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::CloseContextMenu
+2025-11-06T17:25:47Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(End)
+2025-11-06T17:25:47Z [INFO] dispatching typed action: warp::ai::blocklist::inline_action::requested_command::RequestedCommandViewAction::ToggleExpanded
+2025-11-06T17:25:47Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:25:51Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::TypedCharacters
+2025-11-06T17:25:51Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:25:51Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::TypedCharacters
+2025-11-06T17:25:51Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:25:51Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::TypedCharacters
+2025-11-06T17:25:51Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:25:52Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::TypedCharacters
+2025-11-06T17:25:52Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:25:52Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::TypedCharacters
+2025-11-06T17:25:52Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:25:52Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::TypedCharacters
+2025-11-06T17:25:52Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:25:53Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:25:53Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::KeyDown
+2025-11-06T17:25:53Z [INFO] Flushed telemetry events.
+2025-11-06T17:25:57Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:26:01Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(Begin { point: BlockListPoint { row: Lines(OrderedFloat(393.4848799854517)), column: 28 }, side: Right, selection_type: Simple, position: Vector2F(<246, 529>) })
+2025-11-06T17:26:01Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseDown(None))
+2025-11-06T17:26:01Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::CloseContextMenu
+2025-11-06T17:26:01Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(End)
+2025-11-06T17:26:01Z [INFO] dispatching typed action: warp::ai::blocklist::inline_action::requested_command::RequestedCommandViewAction::ToggleExpanded
+2025-11-06T17:26:01Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:26:23Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:26:23Z [INFO] Flushed telemetry events.
+2025-11-06T17:26:53Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:26:53Z [INFO] Flushed telemetry events.
+2025-11-06T17:26:58Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(Begin { point: BlockListPoint { row: Lines(OrderedFloat(393.09238135814667)), column: 31 }, side: Left, selection_type: Simple, position: Vector2F(<265, 604>) })
+2025-11-06T17:26:58Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseDown(None))
+2025-11-06T17:26:58Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::CloseContextMenu
+2025-11-06T17:26:58Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(End)
+2025-11-06T17:26:58Z [INFO] dispatching typed action: warp::ai::blocklist::inline_action::requested_command::RequestedCommandViewAction::ToggleExpanded
+2025-11-06T17:26:58Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:27:23Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:27:23Z [INFO] Flushed telemetry events.
+2025-11-06T17:27:45Z [INFO] Checking for update on channel stable_release. Update id is 36QFJEy
+2025-11-06T17:27:45Z [INFO] Fetching channel versions (without changelogs) from Warp server
+2025-11-06T17:27:46Z [INFO] Received channel versions from Warp server: dev: ChannelVersion { version_info: VersionInfo { version: "v0.2025.11.06.08.12.dev_00", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2023.05.12.08.03.dev_00"), last_prominent_update: Some("v0.2025.03.05.08.02.dev_00"), is_rollback: None }, overrides: [] }; preview: ChannelVersion { version_info: VersionInfo { version: "v0.2025.10.29.08.12.preview_04", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2025.09.10.08.11.preview_01"), last_prominent_update: Some("v0.2025.09.17.08.11.preview_01"), is_rollback: None }, overrides: [] }; canary: ChannelVersion { version_info: VersionInfo { version: "v0.2022.09.29.08.08.canary_00", version_for_new_users: None, update_by: None, soft_cutoff: None, last_prominent_update: None, is_rollback: None }, overrides: [] }; beta: ChannelVersion { version_info: VersionInfo { version: "v0.2024.12.18.08.02.beta_00", version_for_new_users: None, update_by: None, soft_cutoff: None, last_prominent_update: None, is_rollback: None }, overrides: [] }; stable: ChannelVersion { version_info: VersionInfo { version: "v0.2025.10.29.08.12.stable_04", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2025.09.10.08.11.stable_01"), last_prominent_update: Some("v0.2025.10.22.08.13.stable_02"), is_rollback: None }, overrides: [] }
+2025-11-06T17:27:46Z [INFO] Already up to date with v0.2025.10.29.08.12.stable_04
+2025-11-06T17:27:46Z [INFO] No update available
+2025-11-06T17:27:53Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:27:54Z [INFO] Flushed telemetry events.
+2025-11-06T17:28:24Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:28:24Z [INFO] Flushed telemetry events.
+2025-11-06T17:28:49Z [INFO] fetching updated cloud objects
+2025-11-06T17:28:54Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:28:54Z [INFO] Flushed telemetry events.
+2025-11-06T17:29:24Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:29:24Z [INFO] Flushed telemetry events.
+2025-11-06T17:29:54Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:29:54Z [INFO] Flushed telemetry events.
+2025-11-06T17:30:24Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:30:24Z [INFO] Flushed telemetry events.
+2025-11-06T17:30:27Z [INFO] Not opting existing user into cloud preferences
+2025-11-06T17:30:28Z [INFO] Ensuring no duplicate cloud prefs
+2025-11-06T17:30:28Z [INFO] Initial load complete, syncing cloud preferences. Force cloud to match local: No
+2025-11-06T17:30:28Z [INFO] Updating local preference with storage key InputBoxTypeSetting and value "Universal" to match cloud preference
+2025-11-06T17:30:28Z [INFO] Updating local preference with storage key IsSettingsSyncEnabled and value true to match cloud preference
+2025-11-06T17:30:28Z [INFO] Updating local preference with storage key NextCommandSuggestionsUpgradeBannerNumTimesShownThisPeriod and value 0 to match cloud preference
+2025-11-06T17:30:28Z [INFO] Updating local preference with storage key ShouldAddAgentModeChip and value false to match cloud preference
+2025-11-06T17:30:28Z [INFO] Updating local preference with storage key CrashReportingEnabled and value true to match cloud preference
+2025-11-06T17:30:28Z [INFO] Updating local preference with storage key EnteredAgentModeNumTimes and value 2 to match cloud preference
+2025-11-06T17:30:28Z [INFO] Updating local preference with storage key AIRequestQuotaInfoSetting and value {"cycle_history":[{"banner_state":{"dismissed":false},"end_date":"2025-12-07T17:04:09.114565Z","was_quota_exceeded":false}]} to match cloud preference
+2025-11-06T17:30:28Z [INFO] Updating local preference with storage key DidShowCodeLaunchModal and value true to match cloud preference
+2025-11-06T17:30:28Z [INFO] Updating local preference with storage key TelemetryEnabled and value true to match cloud preference
+2025-11-06T17:30:28Z [INFO] Warp Drive privacy preferences are set, using those for telemetry and crash reporting
+2025-11-06T17:30:54Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:30:54Z [INFO] Flushed telemetry events.
+2025-11-06T17:31:24Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:31:24Z [INFO] Flushed telemetry events.
+2025-11-06T17:31:47Z [INFO] Received CommandFinished hook
+2025-11-06T17:31:47Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:31:47Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:31:47Z [INFO] Received Precmd hook
+2025-11-06T17:31:47Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:31:48Z [INFO] Received InputBuffer hook
+2025-11-06T17:31:51Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:31:54Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:31:54Z [INFO] Flushed telemetry events.
+2025-11-06T17:32:01Z [INFO] notifying view observers and updating windows for timer id 2482
+2025-11-06T17:32:01Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::OpenInputContextMenu { position: Vector2F(<36.333332, 3>) }
+2025-11-06T17:32:02Z [INFO] notifying view observers and updating windows for timer id 2483
+2025-11-06T17:32:04Z [INFO] dispatching typed action: warp::menu::MenuAction::Close(true)
+2025-11-06T17:32:04Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::InputContextMenuItem(Paste)
+2025-11-06T17:32:04Z [INFO] Unable to read HTML from clipboard: ContentNotAvailable - "The clipboard contents were not available in the requested format or the clipboard is empty.", falling back to plaintext.
+2025-11-06T17:32:04Z [INFO] dispatching typed action: warp::menu::MenuAction::Select(Index { row: 0, item: 0 })
+2025-11-06T17:32:04Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:32:04Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:32:07Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Enter
+2025-11-06T17:32:07Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:32:07Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:32:07Z [INFO] Received Preexec hook
+2025-11-06T17:32:08Z [INFO] Received CommandFinished hook
+2025-11-06T17:32:08Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:32:08Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:32:08Z [INFO] Received Precmd hook
+2025-11-06T17:32:08Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:32:08Z [INFO] Received InputBuffer hook
+2025-11-06T17:32:10Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:32:12Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Right
+2025-11-06T17:32:14Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:14Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:32:14Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:15Z [WARN] Unexpectedly missing document for Warp Drive client ID Client-c854c6f7-70aa-4b22-b0df-ee2cf5a38179
+2025-11-06T17:32:15Z [INFO] Received ObjectContentChanged message in CloudObjects::Listener
+2025-11-06T17:32:15Z [INFO] in memory revision is greater or equal to metadata from update, ignoring
+2025-11-06T17:32:15Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Right
+2025-11-06T17:32:23Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:23Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:23Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:24Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:24Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:32:24Z [INFO] Flushed telemetry events.
+2025-11-06T17:32:25Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:32:25Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:32:25Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:32:26Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:32:26Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:32:26Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:32:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:32:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:28Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:29Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:29Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:29Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:29Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:30Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:30Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:30Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:30Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:32Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:32Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:32Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:33Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:33Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:33Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:33Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:32:34Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Right
+2025-11-06T17:32:36Z [INFO] notifying view observers and updating windows for timer id 2527
+2025-11-06T17:32:39Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:32:39Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:32:39Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:32:41Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:41Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:42Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:42Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:42Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:42Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:42Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:42Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:43Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:43Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:43Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:43Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:44Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:44Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:44Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:44Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:48Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:48Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:48Z [INFO] dispatching action for "root_view:maybe_stop_active_voice_input"
+2025-11-06T17:32:52Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:32:52Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:32:53Z [INFO] dispatching action for "root_view:maybe_stop_active_voice_input"
+2025-11-06T17:32:54Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Enter
+2025-11-06T17:32:54Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:32:54Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:32:54Z [INFO] Received Preexec hook
+2025-11-06T17:32:54Z [INFO] Received CommandFinished hook
+2025-11-06T17:32:54Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:32:54Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:32:54Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:32:54Z [INFO] Received Precmd hook
+2025-11-06T17:32:54Z [INFO] Received InputBuffer hook
+2025-11-06T17:32:55Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:32:55Z [INFO] Flushed telemetry events.
+2025-11-06T17:32:57Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Right
+2025-11-06T17:32:59Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Left
+2025-11-06T17:33:00Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:33:00Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:33:00Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:33:01Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:33:01Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:33:01Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:33:01Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:33:02Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:33:03Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:33:03Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:33:04Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:33:04Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:33:05Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:33:05Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:33:06Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:33:06Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:33:07Z [INFO] dispatching action for "root_view:maybe_stop_active_voice_input"
+2025-11-06T17:33:08Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:33:08Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:33:08Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:33:08Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:33:09Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:33:09Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:33:10Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Enter
+2025-11-06T17:33:10Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:10Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:33:10Z [INFO] Received Preexec hook
+2025-11-06T17:33:10Z [INFO] Received CommandFinished hook
+2025-11-06T17:33:10Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:33:10Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:33:10Z [INFO] Received Precmd hook
+2025-11-06T17:33:10Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:10Z [INFO] Received InputBuffer hook
+2025-11-06T17:33:13Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Right
+2025-11-06T17:33:15Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Enter
+2025-11-06T17:33:15Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:15Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:33:15Z [INFO] Received Preexec hook
+2025-11-06T17:33:15Z [INFO] Received CommandFinished hook
+2025-11-06T17:33:15Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:33:15Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:33:15Z [INFO] Received Precmd hook
+2025-11-06T17:33:15Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:15Z [INFO] Received InputBuffer hook
+2025-11-06T17:33:24Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::InsertSuggestedAgentModeQuery
+2025-11-06T17:33:24Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:24Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:24Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:33:25Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:33:25Z [INFO] Flushed telemetry events.
+2025-11-06T17:33:25Z [INFO] Updating cloud preference with storage key EnteredAgentModeNumTimes to value 3
+2025-11-06T17:33:25Z [INFO] notifying view observers and updating windows for timer id 2529
+2025-11-06T17:33:25Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:33:25Z [WARN] Failed to save AI Document to Warp Drive. Skipping
+2025-11-06T17:33:25Z [INFO] Received ObjectContentChanged message in CloudObjects::Listener
+2025-11-06T17:33:25Z [INFO] in memory revision is greater or equal to metadata from update, ignoring
+2025-11-06T17:33:31Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:33:31Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:32Z [INFO] Received Preexec hook
+2025-11-06T17:33:32Z [INFO] Received CommandFinished hook
+2025-11-06T17:33:32Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:33:32Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:33:32Z [INFO] Received Precmd hook
+2025-11-06T17:33:32Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:32Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:32Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(Begin { point: BlockListPoint { row: Lines(OrderedFloat(525.2673807740211)), column: 140 }, side: Left, selection_type: Simple, position: Vector2F(<1141, 620>) })
+2025-11-06T17:33:32Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseDown(None))
+2025-11-06T17:33:32Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::CloseContextMenu
+2025-11-06T17:33:32Z [INFO] Received InputBuffer hook
+2025-11-06T17:33:32Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(End)
+2025-11-06T17:33:32Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::ToggleAutoexecuteMode
+2025-11-06T17:33:36Z [INFO] notifying view observers and updating windows for timer id 2569
+2025-11-06T17:33:37Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:33:37Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:37Z [INFO] Received Preexec hook
+2025-11-06T17:33:37Z [INFO] Received CommandFinished hook
+2025-11-06T17:33:37Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:33:37Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:33:37Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:37Z [INFO] Received Precmd hook
+2025-11-06T17:33:37Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:37Z [INFO] Received InputBuffer hook
+2025-11-06T17:33:42Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:33:42Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:33:42Z [INFO] Received Preexec hook
+2025-11-06T17:33:55Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:33:55Z [INFO] Flushed telemetry events.
+2025-11-06T17:34:25Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:34:25Z [INFO] Flushed telemetry events.
+2025-11-06T17:34:35Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(Begin { point: BlockListPoint { row: Lines(OrderedFloat(533.4173803925514)), column: 29 }, side: Left, selection_type: Simple, position: Vector2F(<250, 580>) })
+2025-11-06T17:34:35Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseDown(None))
+2025-11-06T17:34:35Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::CloseContextMenu
+2025-11-06T17:34:35Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(End)
+2025-11-06T17:34:35Z [INFO] dispatching typed action: warp::ai::blocklist::inline_action::requested_command::RequestedCommandViewAction::ToggleExpanded
+2025-11-06T17:34:35Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:34:47Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::TypedCharacters
+2025-11-06T17:34:47Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:34:47Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::TypedCharacters
+2025-11-06T17:34:47Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:34:48Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::TypedCharacters
+2025-11-06T17:34:48Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:34:49Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::KeyDown
+2025-11-06T17:34:49Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:34:49Z [INFO] Received CommandFinished hook
+2025-11-06T17:34:49Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:34:49Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:34:49Z [INFO] Received Precmd hook
+2025-11-06T17:34:50Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:34:50Z [INFO] Received InputBuffer hook
+2025-11-06T17:34:55Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:34:56Z [INFO] Flushed telemetry events.
+2025-11-06T17:34:57Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:35:26Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:26Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:26Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:26Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:35:26Z [INFO] Flushed telemetry events.
+2025-11-06T17:35:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:27Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:27Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:27Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:35:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:27Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:27Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:28Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:28Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:29Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:29Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:29Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:30Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:30Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:30Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:30Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:30Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:30Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:30Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:30Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:31Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:31Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:31Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:31Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:31Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:31Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:31Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:31Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Backspace
+2025-11-06T17:35:31Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:31Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:31Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:32Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:32Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:32Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:32Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:32Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:32Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:33Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:33Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:33Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:33Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:33Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:33Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:34Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:34Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:34Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:34Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:34Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:34Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:35Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:35Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:35Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:35Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:35Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:35Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:36Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:36Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:36Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:36Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:36Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:36Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:36Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:35:37Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:37Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:37Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:37Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:37Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:37Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:37Z [INFO] Updating cloud preference with storage key EnteredAgentModeNumTimes to value 4
+2025-11-06T17:35:37Z [INFO] Received ObjectContentChanged message in CloudObjects::Listener
+2025-11-06T17:35:37Z [INFO] Updating local preference with storage key EnteredAgentModeNumTimes and value 4 to match cloud preference
+2025-11-06T17:35:37Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:35:37Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:37Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:35:37Z [WARN] Failed to save AI Document to Warp Drive. Skipping
+2025-11-06T17:35:38Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:35:38Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Enter
+2025-11-06T17:35:38Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:35:38Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:35:38Z [INFO] Received Preexec hook
+2025-11-06T17:35:38Z [INFO] Received CommandFinished hook
+2025-11-06T17:35:38Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:35:38Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:35:38Z [INFO] Received Precmd hook
+2025-11-06T17:35:38Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:35:38Z [INFO] Received InputBuffer hook
+2025-11-06T17:35:45Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::InsertSuggestedAgentModeQuery
+2025-11-06T17:35:45Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:35:45Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:35:45Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:35:45Z [INFO] Updating cloud preference with storage key EnteredAgentModeNumTimes to value 5
+2025-11-06T17:35:45Z [INFO] notifying view observers and updating windows for timer id 2837
+2025-11-06T17:35:45Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:35:46Z [WARN] Failed to save AI Document to Warp Drive. Skipping
+2025-11-06T17:35:46Z [INFO] Received ObjectContentChanged message in CloudObjects::Listener
+2025-11-06T17:35:46Z [INFO] in memory revision is greater or equal to metadata from update, ignoring
+2025-11-06T17:35:52Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:35:52Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:35:52Z [INFO] Received Preexec hook
+2025-11-06T17:35:52Z [INFO] Received CommandFinished hook
+2025-11-06T17:35:52Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:35:52Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:35:52Z [INFO] Received Precmd hook
+2025-11-06T17:35:52Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:35:52Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:35:52Z [INFO] Received InputBuffer hook
+2025-11-06T17:35:56Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:35:56Z [INFO] Flushed telemetry events.
+2025-11-06T17:35:57Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:36:04Z [INFO] notifying view observers and updating windows for timer id 2882
+2025-11-06T17:36:07Z [INFO] notifying view observers and updating windows for timer id 2884
+2025-11-06T17:36:09Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:36:09Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:36:10Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:36:10Z [INFO] Updating cloud preference with storage key EnteredAgentModeNumTimes to value 6
+2025-11-06T17:36:11Z [WARN] Failed to save AI Document to Warp Drive. Skipping
+2025-11-06T17:36:11Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:36:11Z [INFO] Received ObjectContentChanged message in CloudObjects::Listener
+2025-11-06T17:36:11Z [INFO] in memory revision is greater or equal to metadata from update, ignoring
+2025-11-06T17:36:11Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:36:11Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:36:11Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:36:13Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Enter
+2025-11-06T17:36:13Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:36:13Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:36:13Z [INFO] Received Preexec hook
+2025-11-06T17:36:19Z [INFO] Received CommandFinished hook
+2025-11-06T17:36:19Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:36:19Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:36:19Z [INFO] Received Precmd hook
+2025-11-06T17:36:19Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:36:19Z [INFO] Received InputBuffer hook
+2025-11-06T17:36:26Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:36:26Z [INFO] Flushed telemetry events.
+2025-11-06T17:36:27Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::InsertSuggestedAgentModeQuery
+2025-11-06T17:36:27Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:36:27Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:36:27Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:36:28Z [INFO] Updating cloud preference with storage key EnteredAgentModeNumTimes to value 7
+2025-11-06T17:36:28Z [INFO] notifying view observers and updating windows for timer id 2896
+2025-11-06T17:36:28Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:36:28Z [WARN] Failed to save AI Document to Warp Drive. Skipping
+2025-11-06T17:36:28Z [INFO] Received ObjectContentChanged message in CloudObjects::Listener
+2025-11-06T17:36:28Z [INFO] in memory revision is greater or equal to metadata from update, ignoring
+2025-11-06T17:36:56Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:36:57Z [INFO] Flushed telemetry events.
+2025-11-06T17:37:18Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:37:18Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:37:18Z [INFO] Received Preexec hook
+2025-11-06T17:37:18Z [INFO] Received CommandFinished hook
+2025-11-06T17:37:18Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:37:18Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:37:18Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:37:18Z [INFO] Received Precmd hook
+2025-11-06T17:37:18Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:37:18Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:37:18Z [INFO] Received InputBuffer hook
+2025-11-06T17:37:18Z [INFO] Received Preexec hook
+2025-11-06T17:37:18Z [INFO] Received CommandFinished hook
+2025-11-06T17:37:18Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:37:18Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:37:18Z [INFO] Received Precmd hook
+2025-11-06T17:37:18Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:37:18Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:37:19Z [INFO] Received InputBuffer hook
+2025-11-06T17:37:27Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:37:27Z [INFO] Flushed telemetry events.
+2025-11-06T17:37:46Z [INFO] Checking for update on channel stable_release. Update id is sSJotRY
+2025-11-06T17:37:46Z [INFO] Fetching channel versions (without changelogs) from Warp server
+2025-11-06T17:37:46Z [INFO] Received channel versions from Warp server: dev: ChannelVersion { version_info: VersionInfo { version: "v0.2025.11.06.08.12.dev_00", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2023.05.12.08.03.dev_00"), last_prominent_update: Some("v0.2025.03.05.08.02.dev_00"), is_rollback: None }, overrides: [] }; preview: ChannelVersion { version_info: VersionInfo { version: "v0.2025.10.29.08.12.preview_04", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2025.09.10.08.11.preview_01"), last_prominent_update: Some("v0.2025.09.17.08.11.preview_01"), is_rollback: None }, overrides: [] }; canary: ChannelVersion { version_info: VersionInfo { version: "v0.2022.09.29.08.08.canary_00", version_for_new_users: None, update_by: None, soft_cutoff: None, last_prominent_update: None, is_rollback: None }, overrides: [] }; beta: ChannelVersion { version_info: VersionInfo { version: "v0.2024.12.18.08.02.beta_00", version_for_new_users: None, update_by: None, soft_cutoff: None, last_prominent_update: None, is_rollback: None }, overrides: [] }; stable: ChannelVersion { version_info: VersionInfo { version: "v0.2025.10.29.08.12.stable_04", version_for_new_users: None, update_by: None, soft_cutoff: Some("v0.2025.09.10.08.11.stable_01"), last_prominent_update: Some("v0.2025.10.22.08.13.stable_02"), is_rollback: None }, overrides: [] }
+2025-11-06T17:37:46Z [INFO] Already up to date with v0.2025.10.29.08.12.stable_04
+2025-11-06T17:37:46Z [INFO] No update available
+2025-11-06T17:37:47Z [INFO] Websocket for CloudObjects::Listener is done; restarting after 0s.
+2025-11-06T17:37:47Z [INFO] Attempting to start websocket connection in CloudObjects::Listener
+2025-11-06T17:37:47Z [INFO] Websocket is ready. Getting latest set of updated objects from CloudObjects::Listener
+2025-11-06T17:37:47Z [INFO] fetching updated cloud objects
+2025-11-06T17:37:47Z [INFO] Updating local preference with storage key ShouldShowCodeSuggestionSpeedbump and value false to match cloud preference
+2025-11-06T17:37:50Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:37:50Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:37:50Z [INFO] Received Preexec hook
+2025-11-06T17:37:50Z [INFO] Received CommandFinished hook
+2025-11-06T17:37:50Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:37:50Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:37:50Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:37:50Z [INFO] Received Precmd hook
+2025-11-06T17:37:50Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:37:51Z [INFO] Received InputBuffer hook
+2025-11-06T17:37:57Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:37:57Z [INFO] Flushed telemetry events.
+2025-11-06T17:38:05Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:38:15Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:38:15Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:15Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:15Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:15Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:15Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:15Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:15Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::editor::view::EditorAction::UserInsert(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching typed action: warp::code::editor::view::CodeEditorViewAction::UserTyped(UserInput { .. })
+2025-11-06T17:38:16Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:38:17Z [INFO] Updating cloud preference with storage key EnteredAgentModeNumTimes to value 8
+2025-11-06T17:38:17Z [WARN] Failed to save AI Document to Warp Drive. Skipping
+2025-11-06T17:38:17Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Enter
+2025-11-06T17:38:17Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:38:17Z [INFO] Received ObjectContentChanged message in CloudObjects::Listener
+2025-11-06T17:38:17Z [INFO] in memory revision is greater or equal to metadata from update, ignoring
+2025-11-06T17:38:18Z [WARN] Tried to update output for message which no longer has a client representation
+2025-11-06T17:38:27Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:38:27Z [INFO] Flushed telemetry events.
+2025-11-06T17:38:57Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:38:57Z [INFO] Flushed telemetry events.
+2025-11-06T17:38:59Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(Begin { point: BlockListPoint { row: Lines(OrderedFloat(720.3148750066757)), column: 149 }, side: Right, selection_type: Simple, position: Vector2F(<1215, 680>) })
+2025-11-06T17:38:59Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseDown(None))
+2025-11-06T17:38:59Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::CloseContextMenu
+2025-11-06T17:38:59Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(End)
+2025-11-06T17:38:59Z [INFO] dispatching typed action: warp::ai::blocklist::inline_action::requested_command::RequestedCommandViewAction::Accept
+2025-11-06T17:38:59Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:38:59Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:38:59Z [INFO] Received Preexec hook
+2025-11-06T17:39:00Z [INFO] Received CommandFinished hook
+2025-11-06T17:39:00Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:39:00Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:39:00Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:39:00Z [INFO] Received Precmd hook
+2025-11-06T17:39:00Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:39:00Z [INFO] Received InputBuffer hook
+2025-11-06T17:39:03Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:39:03Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:39:03Z [INFO] Received Preexec hook
+2025-11-06T17:39:03Z [INFO] Received CommandFinished hook
+2025-11-06T17:39:03Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:39:03Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:39:03Z [INFO] Received Precmd hook
+2025-11-06T17:39:03Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:39:03Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:39:04Z [INFO] Received InputBuffer hook
+2025-11-06T17:39:08Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:39:09Z [INFO] notifying view observers and updating windows for timer id 3394
+2025-11-06T17:39:09Z [WARN] Not handling MouseMoved event in Hoverable due to back-to-back synthetic events.
+2025-11-06T17:39:10Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(Begin { point: BlockListPoint { row: Lines(OrderedFloat(733.7748755216599)), column: 152 }, side: Left, selection_type: Simple, position: Vector2F(<1234, 458>) })
+2025-11-06T17:39:10Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseDown(None))
+2025-11-06T17:39:10Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::CloseContextMenu
+2025-11-06T17:39:10Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(End)
+2025-11-06T17:39:10Z [INFO] dispatching typed action: warp::ai::blocklist::block::AIBlockAction::CopyAIBlockCodeSnippet("ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOAmHQdzVZwO+u4djMjuNJpzRKyeoGzRdvTCFvFXe8OF jesssser04@gmail.com")
+2025-11-06T17:39:12Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(Begin { point: BlockListPoint { row: Lines(OrderedFloat(733.5873755216599)), column: 151 }, side: Right, selection_type: Simple, position: Vector2F(<1230, 455>) })
+2025-11-06T17:39:12Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseDown(None))
+2025-11-06T17:39:12Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::CloseContextMenu
+2025-11-06T17:39:12Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(End)
+2025-11-06T17:39:12Z [INFO] dispatching typed action: warp::ai::blocklist::block::AIBlockAction::CopyAIBlockCodeSnippet("ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOAmHQdzVZwO+u4djMjuNJpzRKyeoGzRdvTCFvFXe8OF jesssser04@gmail.com")
+2025-11-06T17:39:16Z [INFO] active window changed: None
+2025-11-06T17:39:16Z [INFO] dispatching global action for root_view:update_quake_mode_state
+2025-11-06T17:39:16Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:39:16Z [INFO] notifying view observers and updating windows for timer id 3395
+2025-11-06T17:39:27Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:39:28Z [INFO] Flushed telemetry events.
+2025-11-06T17:39:38Z [INFO] fetching updated cloud objects
+2025-11-06T17:39:58Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:39:58Z [INFO] Flushed telemetry events.
+2025-11-06T17:40:28Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:40:28Z [INFO] Flushed telemetry events.
+2025-11-06T17:40:32Z [INFO] Not opting existing user into cloud preferences
+2025-11-06T17:40:33Z [INFO] Ensuring no duplicate cloud prefs
+2025-11-06T17:40:33Z [INFO] Initial load complete, syncing cloud preferences. Force cloud to match local: No
+2025-11-06T17:40:33Z [INFO] Updating local preference with storage key InputBoxTypeSetting and value "Universal" to match cloud preference
+2025-11-06T17:40:33Z [INFO] Updating local preference with storage key IsSettingsSyncEnabled and value true to match cloud preference
+2025-11-06T17:40:33Z [INFO] Updating local preference with storage key NextCommandSuggestionsUpgradeBannerNumTimesShownThisPeriod and value 0 to match cloud preference
+2025-11-06T17:40:33Z [INFO] Updating local preference with storage key ShouldAddAgentModeChip and value false to match cloud preference
+2025-11-06T17:40:33Z [INFO] Updating local preference with storage key CrashReportingEnabled and value true to match cloud preference
+2025-11-06T17:40:33Z [INFO] Updating local preference with storage key EnteredAgentModeNumTimes and value 8 to match cloud preference
+2025-11-06T17:40:33Z [INFO] Updating local preference with storage key AIRequestQuotaInfoSetting and value {"cycle_history":[{"banner_state":{"dismissed":false},"end_date":"2025-12-07T17:04:09.114565Z","was_quota_exceeded":false}]} to match cloud preference
+2025-11-06T17:40:33Z [INFO] Updating local preference with storage key ShouldShowCodeSuggestionSpeedbump and value false to match cloud preference
+2025-11-06T17:40:33Z [INFO] Updating local preference with storage key DidShowCodeLaunchModal and value true to match cloud preference
+2025-11-06T17:40:33Z [INFO] Updating local preference with storage key TelemetryEnabled and value true to match cloud preference
+2025-11-06T17:40:33Z [INFO] Warp Drive privacy preferences are set, using those for telemetry and crash reporting
+2025-11-06T17:40:58Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:40:58Z [INFO] Flushed telemetry events.
+2025-11-06T17:41:24Z [INFO] active window changed: Some(WindowId(0))
+2025-11-06T17:41:24Z [INFO] dispatching global action for root_view:update_quake_mode_state
+2025-11-06T17:41:24Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:41:26Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(Begin { position: DisplayPointAndClampDirection { point: DisplayPoint(Point { row: 0, column: 0 }), clamp_direction: Down }, add: false })
+2025-11-06T17:41:26Z [INFO] dispatching typed action: warp::editor::view::EditorAction::ClearParentSelections
+2025-11-06T17:41:26Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Focus
+2025-11-06T17:41:26Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:41:26Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:41:26Z [INFO] notifying view observers and updating windows for timer id 3404
+2025-11-06T17:41:26Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Select(End)
+2025-11-06T17:41:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Right
+2025-11-06T17:41:27Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Right
+2025-11-06T17:41:28Z [INFO] Dropping empty RudderStack telemetry batch
+2025-11-06T17:41:28Z [INFO] Flushed telemetry events.
+2025-11-06T17:41:28Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Down
+2025-11-06T17:41:31Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Down
+2025-11-06T17:41:32Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:41:32Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:41:33Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:41:33Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:41:33Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:41:34Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:41:34Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:41:34Z [INFO] Updating cloud preference with storage key EnteredAgentModeNumTimes to value 9
+2025-11-06T17:41:34Z [WARN] Failed to save AI Document to Warp Drive. Skipping
+2025-11-06T17:41:34Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:41:34Z [INFO] Received ObjectContentChanged message in CloudObjects::Listener
+2025-11-06T17:41:34Z [INFO] in memory revision is greater or equal to metadata from update, ignoring
+2025-11-06T17:41:35Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:41:35Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:41:35Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:41:36Z [INFO] Updating cloud preference with storage key EnteredAgentModeNumTimes to value 10
+2025-11-06T17:41:36Z [WARN] Failed to save AI Document to Warp Drive. Skipping
+2025-11-06T17:41:36Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:41:36Z [INFO] dispatching global action for workspace:save_app
+2025-11-06T17:41:36Z [INFO] Received ObjectContentChanged message in CloudObjects::Listener
+2025-11-06T17:41:36Z [INFO] in memory revision is greater or equal to metadata from update, ignoring
+2025-11-06T17:41:37Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Up
+2025-11-06T17:41:38Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Down
+2025-11-06T17:41:39Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Enter
+2025-11-06T17:41:39Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:41:39Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:41:39Z [INFO] Received Preexec hook
+2025-11-06T17:41:42Z [INFO] Received CommandFinished hook
+2025-11-06T17:41:42Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:41:42Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:41:42Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:41:42Z [INFO] Received Precmd hook
+2025-11-06T17:41:42Z [INFO] Received InputBuffer hook
+2025-11-06T17:41:46Z [INFO] notifying view observers and updating windows for timer id 3407
+2025-11-06T17:41:51Z [INFO] notifying view observers and updating windows for timer id 3408
+2025-11-06T17:41:58Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:41:58Z [INFO] Flushed telemetry events.
+2025-11-06T17:42:03Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Right
+2025-11-06T17:42:04Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Enter
+2025-11-06T17:42:04Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:42:04Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:42:04Z [INFO] Received Preexec hook
+2025-11-06T17:42:04Z [INFO] Received CommandFinished hook
+2025-11-06T17:42:04Z [INFO] Tried to exit the alternate screen, but it was already inactive
+2025-11-06T17:42:04Z [INFO] Block finished with new state DoneWithExecution
+2025-11-06T17:42:04Z [INFO] Received Precmd hook
+2025-11-06T17:42:04Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:42:05Z [INFO] Received InputBuffer hook
+2025-11-06T17:42:08Z [INFO] notifying view observers and updating windows for timer id 3413
+2025-11-06T17:42:09Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Right
+2025-11-06T17:42:10Z [INFO] dispatching typed action: warp::editor::view::EditorAction::Enter
+2025-11-06T17:42:10Z [INFO] dispatching typed action: warp::pane_group::PaneGroupAction::HandleFocusChange
+2025-11-06T17:42:10Z [WARN] Received 'end_in_band_command_output' while not expecting to read in-band command output.
+2025-11-06T17:42:11Z [INFO] Received Preexec hook
+2025-11-06T17:42:28Z [INFO] Start to send telemetry events to RudderStack
+2025-11-06T17:42:29Z [INFO] Flushed telemetry events.
+2025-11-06T17:42:41Z [INFO] notifying view observers and updating windows for timer id 3414
+2025-11-06T17:42:43Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::Focus
+2025-11-06T17:42:43Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(Begin { point: BlockListPoint { row: Lines(OrderedFloat(759.4223741441965)), column: 22 }, side: Left, selection_type: Simple, position: Vector2F(<196, 301>) })
+2025-11-06T17:42:43Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseDown(Some(BlockIndex(22))))
+2025-11-06T17:42:43Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::CloseContextMenu
+2025-11-06T17:42:43Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockSelect(MouseUp { block_index: BlockIndex(22), is_ctrl_down: false, is_cmd_down: false, is_shift_down: false })
+2025-11-06T17:42:43Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::ClickOnGrid { position: BlockList(WithinBlock { block_index: BlockIndex(22), grid: PromptAndCommand, inner: Point { row: 0, col: 22 } }), modifiers: ModifiersState { alt: false, cmd: false, shift: false, ctrl: false, func: false } }
+2025-11-06T17:42:43Z [INFO] dispatching typed action: warp::terminal::view::action::TerminalAction::BlockTextSelect(End)

@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="dev.warp.Warp.desktop" score="125" last-seen="1762449846"/>
+    <application id="org.gnome.Software.desktop" score="17" last-seen="1762448482"/>
+    <application id="org.gnome.Nautilus.desktop" score="5" last-seen="1762449916"/>
+    <application id="firefox-esr.desktop" score="100" last-seen="1762449821"/>
+  </context>
+</application-state>

@@ -1,0 +1,489 @@
+[2025-11-06 18:41:43,133]: Response { url: "https://app.warp.dev/analytics/block", status: 200, headers: {"content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net www.googletagmanager.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; img-src 'self' data: fonts.gstatic.com *.googleusercontent.com avatars.githubusercontent.com www.googletagmanager.com forms.hsforms.com track.hubspot.com *.reddit.com; object-src 'none'; frame-src 'self' *.warp.dev https://www.recaptcha.net/recaptcha/ https://recaptcha.google.com/recaptcha/; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.warp.dev securetoken.googleapis.com apis.google.com www.googletagmanager.com cdn.jsdelivr.net *.verisoul.ai js.hs-scripts.com js.hscollectedforms.net js.hs-banner.com js.hs-analytics.net *.mountain.com *.tvads.ai https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.cn/recaptcha/ *.redditstatic.com *.reddit.com pixel.byspotify.com; worker-src 'self' blob: data:; report-uri /csp-report; connect-src 'self' https: wss: securetoken.googleapis.com api.rudderstack.com http://localhost:9277; frame-ancestors 'self'", "content-type": "application/json; charset=utf-8", "set-cookie": "rl_anonymous_id=5d5fa9f8-51b5-4a10-aa8a-9d1bc00de1f9; Path=/; Domain=warp.dev; Max-Age=31536000", "x-frame-options": "DENY", "content-length": "4", "date": "Thu, 06 Nov 2025 17:41:42 GMT", "server": "Google Frontend", "x-cloud-trace-context": "3cbcf24d1250917a7b46db0fe138270b/15771592982152276404", "traceparent": "00-3cbcf24d1250917a7b46db0fe138270b-dadff4417b3ae9b4-00", "via": "1.1 google", "x-xss-protection": "1; mode=block", "cross-origin-opener-policy": "same-origin-allow-popups", "permissions-policy": "camera=(), microphone=(), geolocation=()", "referrer-policy": "no-referrer", "cross-origin-embedder-policy": "unsafe-none", "x-content-type-options": "nosniff", "strict-transport-security": "max-age=31536000; includeSubDomains", "cross-origin-resource-policy": "same-origin", "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"} }
+[2025-11-06 18:41:43,272]: Response { url: "https://app.warp.dev/ai/generate_am_query_suggestions", status: 200, headers: {"content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net www.googletagmanager.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; img-src 'self' data: fonts.gstatic.com *.googleusercontent.com avatars.githubusercontent.com www.googletagmanager.com forms.hsforms.com track.hubspot.com *.reddit.com; object-src 'none'; frame-src 'self' *.warp.dev https://www.recaptcha.net/recaptcha/ https://recaptcha.google.com/recaptcha/; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.warp.dev securetoken.googleapis.com apis.google.com www.googletagmanager.com cdn.jsdelivr.net *.verisoul.ai js.hs-scripts.com js.hscollectedforms.net js.hs-banner.com js.hs-analytics.net *.mountain.com *.tvads.ai https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.cn/recaptcha/ *.redditstatic.com *.reddit.com pixel.byspotify.com; worker-src 'self' blob: data:; report-uri /csp-report; connect-src 'self' https: wss: securetoken.googleapis.com api.rudderstack.com http://localhost:9277; frame-ancestors 'self'", "content-type": "application/json; charset=utf-8", "set-cookie": "rl_anonymous_id=b8285fb9-2205-40e2-9cc2-30e367d23f0f; Path=/; Domain=warp.dev; Max-Age=31536000", "x-frame-options": "DENY", "content-length": "68", "date": "Thu, 06 Nov 2025 17:41:43 GMT", "server": "Google Frontend", "x-cloud-trace-context": "e8be3c1248ecc87e7b46db0fe1382c8c/15722745081504207835", "traceparent": "00-e8be3c1248ecc87e7b46db0fe1382c8c-da326959551413db-00", "via": "1.1 google", "x-xss-protection": "1; mode=block", "cross-origin-opener-policy": "same-origin-allow-popups", "permissions-policy": "camera=(), microphone=(), geolocation=()", "referrer-policy": "no-referrer", "cross-origin-embedder-policy": "unsafe-none", "x-content-type-options": "nosniff", "strict-transport-security": "max-age=31536000; includeSubDomains", "cross-origin-resource-policy": "same-origin", "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"} }
+[2025-11-06 18:41:43,490]: Response { url: "https://app.warp.dev/ai/generate_input_suggestions", status: 200, headers: {"content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net www.googletagmanager.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; img-src 'self' data: fonts.gstatic.com *.googleusercontent.com avatars.githubusercontent.com www.googletagmanager.com forms.hsforms.com track.hubspot.com *.reddit.com; object-src 'none'; frame-src 'self' *.warp.dev https://www.recaptcha.net/recaptcha/ https://recaptcha.google.com/recaptcha/; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.warp.dev securetoken.googleapis.com apis.google.com www.googletagmanager.com cdn.jsdelivr.net *.verisoul.ai js.hs-scripts.com js.hscollectedforms.net js.hs-banner.com js.hs-analytics.net *.mountain.com *.tvads.ai https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.cn/recaptcha/ *.redditstatic.com *.reddit.com pixel.byspotify.com; worker-src 'self' blob: data:; report-uri /csp-report; connect-src 'self' https: wss: securetoken.googleapis.com api.rudderstack.com http://localhost:9277; frame-ancestors 'self'", "content-type": "application/json; charset=utf-8", "set-cookie": "rl_anonymous_id=54ee301d-e908-49f9-a62f-5db6fa888a89; Path=/; Domain=warp.dev; Max-Age=31536000", "x-frame-options": "DENY", "content-length": "77", "date": "Thu, 06 Nov 2025 17:41:43 GMT", "server": "Google Frontend", "traceparent": "00-3b781d453da800307b46db0fe1382e75-315a4744532ca19a-00", "x-cloud-trace-context": "3b781d453da800307b46db0fe1382e75/3556233214541210010", "via": "1.1 google", "x-xss-protection": "1; mode=block", "cross-origin-opener-policy": "same-origin-allow-popups", "permissions-policy": "camera=(), microphone=(), geolocation=()", "referrer-policy": "no-referrer", "cross-origin-embedder-policy": "unsafe-none", "x-content-type-options": "nosniff", "strict-transport-security": "max-age=31536000; includeSubDomains", "cross-origin-resource-policy": "same-origin", "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"} }
+[2025-11-06 18:41:58,344]: Request { method: POST, url: Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("warpianwzlfqdq.dataplane.rudderstack.com")), port: None, path: "/v1/batch", query: None, fragment: None }, headers: {"x-warp-client-id": "warp-app", "x-warp-client-version": "v0.2025.10.29.08.12.stable_04", "x-warp-os-category": "Linux", "x-warp-os-name": "Debian GNU/Linux", "x-warp-os-version": "13", "x-warp-os-linux-kernel-version": "6.12.48+deb13-amd64", "authorization": Sensitive, "content-type": "application/json"} }
+Body {
+  "batch": [
+    {
+      "type": "track",
+      "userId": "ovlMGHi98Rhin6vBqehTe49Eb0z1",
+      "anonymousId": "9c358d5f-a78c-4cb1-9081-2e06aa0e253b",
+      "event": "Open Suggestions Menu",
+      "properties": {
+        "client_id": "warp-app",
+        "payload": "HistoryUp",
+        "release_mode": "stable_release",
+        "tag": "v0.2025.10.29.08.12.stable_04"
+      },
+      "originalTimestamp": "2025-11-06T17:41:32.169094167Z",
+      "context": {
+        "os": {
+          "category": "Linux",
+          "linux_kernel_version": "6.12.48+deb13-amd64",
+          "name": "Debian GNU/Linux",
+          "version": "13"
+        }
+      },
+      "integrations": {
+        "Amplitude": {
+          "session_id": 1762450307
+        }
+      }
+    },
+    {
+      "type": "track",
+      "userId": "ovlMGHi98Rhin6vBqehTe49Eb0z1",
+      "anonymousId": "9c358d5f-a78c-4cb1-9081-2e06aa0e253b",
+      "event": "AgentMode.NaturalLanguageDetection.InputBufferSubmitted",
+      "properties": {
+        "client_id": "warp-app",
+        "payload": {
+          "input_type": "Shell",
+          "is_locked": false,
+          "was_lock_set_with_empty_buffer": false
+        },
+        "release_mode": "stable_release",
+        "tag": "v0.2025.10.29.08.12.stable_04"
+      },
+      "originalTimestamp": "2025-11-06T17:41:39.412549170Z",
+      "context": {
+        "os": {
+          "category": "Linux",
+          "linux_kernel_version": "6.12.48+deb13-amd64",
+          "name": "Debian GNU/Linux",
+          "version": "13"
+        }
+      },
+      "integrations": {
+        "Amplitude": {
+          "session_id": 1762450307
+        }
+      }
+    },
+    {
+      "type": "track",
+      "userId": "ovlMGHi98Rhin6vBqehTe49Eb0z1",
+      "anonymousId": "9c358d5f-a78c-4cb1-9081-2e06aa0e253b",
+      "event": "Block Creation",
+      "properties": {
+        "client_id": "warp-app",
+        "payload": {
+          "block_finished_to_precmd_delay_ms": 145,
+          "honor_ps1_enabled": false,
+          "is_udi_enabled": true,
+          "num_output_lines": 7,
+          "num_output_lines_truncated": 0,
+          "num_secrets_redacted": 0,
+          "terminal_session_id": 176244889121628
+        },
+        "release_mode": "stable_release",
+        "tag": "v0.2025.10.29.08.12.stable_04"
+      },
+      "originalTimestamp": "2025-11-06T17:41:42.747790647Z",
+      "context": {
+        "os": {
+          "category": "Linux",
+          "linux_kernel_version": "6.12.48+deb13-amd64",
+          "name": "Debian GNU/Linux",
+          "version": "13"
+        }
+      },
+      "integrations": {
+        "Amplitude": {
+          "session_id": 1762450307
+        }
+      }
+    }
+  ],
+  "context": {
+    "os": {
+      "category": "Linux",
+      "linux_kernel_version": "6.12.48+deb13-amd64",
+      "name": "Debian GNU/Linux",
+      "version": "13"
+    }
+  },
+  "originalTimestamp": "2025-11-06T17:41:58.267266602Z"
+}
+[2025-11-06 18:41:58,839]: Response { url: "https://warpianwzlfqdq.dataplane.rudderstack.com/v1/batch", status: 200, headers: {"content-type": "text/plain; charset=utf-8", "date": "Thu, 06 Nov 2025 17:41:58 GMT", "vary": "Origin", "content-length": "2"} }
+[2025-11-06 18:42:03,802]: Request { method: POST, url: Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("app.warp.dev")), port: None, path: "/graphql/v2", query: Some("op=MarkAcceptedIntelligentAutosuggestion"), fragment: None }, headers: {"x-warp-client-id": "warp-app", "x-warp-client-version": "v0.2025.10.29.08.12.stable_04", "x-warp-os-category": "Linux", "x-warp-os-name": "Debian GNU/Linux", "x-warp-os-version": "13", "x-warp-os-linux-kernel-version": "6.12.48+deb13-amd64", "content-type": "application/json", "authorization": Sensitive} }
+Body {
+  "query": "mutation MarkAcceptedIntelligentAutosuggestion($numAcceptedSuggestions: Int!) {\n  markAcceptedIntelligentAutosuggestion(input: {numAcceptedSuggestions: $numAcceptedSuggestions}, requestContext: {clientContext: {}, osContext: {}}) {\n    __typename\n    ... on MarkAcceptedIntelligentAutosuggestionOutput {\n      requestLimitInfo {\n        isUnlimited\n        nextRefreshTime\n        requestLimit\n        requestsUsedSinceLastRefresh\n        requestLimitRefreshDuration\n        isUnlimitedAutosuggestions\n        acceptedAutosuggestionsLimit\n        acceptedAutosuggestionsSinceLastRefresh\n        isUnlimitedVoice\n        voiceRequestLimit\n        voiceRequestsUsedSinceLastRefresh\n        voiceTokenLimit\n        voiceTokensUsedSinceLastRefresh\n        isUnlimitedCodebaseIndices\n        maxCodebaseIndices\n        maxFilesPerRepo\n        embeddingGenerationBatchSize\n        requestLimitPooling\n      }\n    }\n  }\n}\n",
+  "variables": {
+    "numAcceptedSuggestions": 1
+  },
+  "operationName": "MarkAcceptedIntelligentAutosuggestion"
+}
+[2025-11-06 18:42:03,970]: Response { url: "https://app.warp.dev/graphql/v2?op=MarkAcceptedIntelligentAutosuggestion", status: 200, headers: {"content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net www.googletagmanager.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; img-src 'self' data: fonts.gstatic.com *.googleusercontent.com avatars.githubusercontent.com www.googletagmanager.com forms.hsforms.com track.hubspot.com *.reddit.com; object-src 'none'; frame-src 'self' *.warp.dev https://www.recaptcha.net/recaptcha/ https://recaptcha.google.com/recaptcha/; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.warp.dev securetoken.googleapis.com apis.google.com www.googletagmanager.com cdn.jsdelivr.net *.verisoul.ai js.hs-scripts.com js.hscollectedforms.net js.hs-banner.com js.hs-analytics.net *.mountain.com *.tvads.ai https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.cn/recaptcha/ *.redditstatic.com *.reddit.com pixel.byspotify.com; worker-src 'self' blob: data:; report-uri /csp-report; connect-src 'self' https: wss: securetoken.googleapis.com api.rudderstack.com http://localhost:9277; frame-ancestors 'self'", "content-type": "application/json", "set-cookie": "rl_anonymous_id=cb23a899-5184-4412-8472-bb3e6530a3fc; Path=/; Domain=warp.dev; Max-Age=31536000", "x-frame-options": "DENY", "content-length": "704", "date": "Thu, 06 Nov 2025 17:42:03 GMT", "server": "Google Frontend", "x-cloud-trace-context": "8a25ea4a11c3b3870681711c76966b39/13824929100024568818", "traceparent": "00-8a25ea4a11c3b3870681711c76966b39-bfdc03c4d3ecdbf2-00", "via": "1.1 google", "x-xss-protection": "1; mode=block", "cross-origin-opener-policy": "same-origin-allow-popups", "permissions-policy": "camera=(), microphone=(), geolocation=()", "referrer-policy": "no-referrer", "cross-origin-embedder-policy": "unsafe-none", "x-content-type-options": "nosniff", "strict-transport-security": "max-age=31536000; includeSubDomains", "cross-origin-resource-policy": "same-origin", "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"} }
+[2025-11-06 18:42:04,727]: Request { method: POST, url: Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("app.warp.dev")), port: None, path: "/ai/command_info", query: None, fragment: None }, headers: {"x-warp-client-id": "warp-app", "x-warp-client-version": "v0.2025.10.29.08.12.stable_04", "x-warp-os-category": "Linux", "x-warp-os-name": "Debian GNU/Linux", "x-warp-os-version": "13", "x-warp-os-linux-kernel-version": "6.12.48+deb13-amd64", "content-type": "application/json", "authorization": Sensitive} }
+Body {
+  "command": "git status"
+}
+[2025-11-06 18:42:04,986]: Request { method: POST, url: Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("app.warp.dev")), port: None, path: "/ai/generate_am_query_suggestions", query: None, fragment: None }, headers: {"x-warp-client-id": "warp-app", "x-warp-client-version": "v0.2025.10.29.08.12.stable_04", "x-warp-os-category": "Linux", "x-warp-os-name": "Debian GNU/Linux", "x-warp-os-version": "13", "x-warp-os-linux-kernel-version": "6.12.48+deb13-amd64", "content-type": "application/json", "authorization": Sensitive} }
+Body {
+  "context_messages": [
+    "{\"command\":\"git status\",\"exit_code\":0,\"output\":\"Sur la branche main\\nVotre branche est à jour avec 'origin/main'.\\n\\nFichiers non suivis:\\n  (utilisez \\\"git add <fichier>...\\\" pour inclure dans ce qui sera validé)\\n\\t.bash_history\\n\\t.bash_logout\\n\\t.bashrc\\n\\t.cache/\\n\\t.config/\\n\\t.face\\n\\t.face.icon\\n\\t.gitconfig\\n\\t.local/\\n\\t.mozilla/\\n\\t.profile\\n\\t.ssh/\\n\\t.sudo_as_admin_successful\\n\\t\\\"T\\\\303\\\\251l\\\\303\\\\251chargements/\\\"\\n\\tsmart_irrigation/\\n\\naucune modification ajoutée à la validation mais des fichiers non suivis sont présents (utilisez \\\"git add\\\" pour les suivre)\",\"pwd\":\"/home/jesselee\"}"
+  ],
+  "system_context": "{\"os\":{\"category\":\"Linux\",\"distribution\":\"Debian GNU/Linux\"},\"shell_name\":\"bash\",\"shell_version\":\"5.2.37(1)-release\"}",
+  "exit_code": 0
+}
+[2025-11-06 18:42:04,986]: Request { method: POST, url: Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("app.warp.dev")), port: None, path: "/analytics/block", query: None, fragment: None }, headers: {"x-warp-client-id": "warp-app", "x-warp-client-version": "v0.2025.10.29.08.12.stable_04", "x-warp-os-category": "Linux", "x-warp-os-name": "Debian GNU/Linux", "x-warp-os-version": "13", "x-warp-os-linux-kernel-version": "6.12.48+deb13-amd64", "content-type": "application/json", "authorization": Sensitive} }
+Body {
+  "command": "git status",
+  "output": "Sur la branche main\nVotre branche est à jour avec 'origin/main'.\n\nFichiers non suivis:\n  (utilisez \"git add <fichier>...\" pour inclure dans ce qui sera validé)\n\t.bash_history\n\t.bash_logout\n\t.bashrc\n\t.cache/\n\t.config/\n\t.face\n\t.face.icon\n\t.gitconfig\n\t.local/\n\t.mozilla/\n\t.profile\n\t.ssh/\n\t.sudo_as_admin_successful\n\t\"T\\303\\251l\\303\\251chargements/\"\n\tsmart_irrigation/\n\naucune modification ajoutée à la validation mais des fichiers non suivis sont présents (utilisez \"git add\" pour les suivre)",
+  "exit_code": 0,
+  "predicted_command": "git status",
+  "was_autosuggestion_accepted": true,
+  "was_autosuggestion_from_ai": true,
+  "start_ts": "2025-11-06T18:42:04.534026641+01:00",
+  "completed_ts": "2025-11-06T18:42:04.892344462+01:00",
+  "pwd": "/home/jesselee",
+  "shell": "bash",
+  "username": "jesselee",
+  "hostname": "debian",
+  "session_id": 176244889121628,
+  "git_branch": "main",
+  "os": "Linux",
+  "block_id": "precmd-176244889121628-21"
+}
+[2025-11-06 18:42:05,017]: Request { method: POST, url: Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("app.warp.dev")), port: None, path: "/ai/generate_input_suggestions", query: None, fragment: None }, headers: {"x-warp-client-id": "warp-app", "x-warp-client-version": "v0.2025.10.29.08.12.stable_04", "x-warp-os-category": "Linux", "x-warp-os-name": "Debian GNU/Linux", "x-warp-os-version": "13", "x-warp-os-linux-kernel-version": "6.12.48+deb13-amd64", "content-type": "application/json", "authorization": Sensitive} }
+Body {
+  "context_messages": [
+    "{\"input\":\"git config user.email || true\",\"output\":\"jesssser04@gmail.com\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}",
+    "{\"input\":\"ssh-keygen -t ed25519 -C \\\"jesssser04@gmail.com\\\" -f ~/.ssh/id_ed25519 -N \\\"\\\" -q && echo \\\"OK\\\"\",\"output\":\"OK\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}",
+    "{\"input\":\"ls -l ~/.ssh && printf \\\"\\\\nPublic key:\\\\n\\\" && cat ~/.ssh/id_ed25519.pub\",\"output\":\"total 12\\n-rw------- 1 jesselee jesselee 411  6 nov.  18:39 id_ed25519\\n-rw-r--r-- 1 jesselee jesselee 102  6 nov.  18:39 id_ed25519.pub\\n-rw-r--r-- 1 jesselee jesselee 142  6 nov.  18:34 known_hosts\\n\\nPublic key:\\nssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOAmHQdzVZwO+u4djMjuNJpzRKyeoGzRdvTCFvFXe8OF jesssser04@gmail.com\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}",
+    "{\"input\":\"git push -u origin main\",\"output\":\"Énumération des objets: 3, fait.\\nDécompte des objets: 100% (3/3), fait.\\nÉcriture des objets: 100% (3/3), 221 octets | 221.00 Kio/s, fait.\\nTotal 3 (delta 0), réutilisés 0 (delta 0), réutilisés du paquet 0 (depuis 0)\\nTo github.com:macModa/farmm.git\\n * [new branch]      main -> main\\nla branche 'main' est paramétrée pour suivre 'origin/main'.\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}",
+    "{\"input\":\"git status\",\"output\":\"Sur la branche main\\nVotre branche est à jour avec 'origin/main'.\\n\\nFichiers non suivis:\\n  (utilisez \\\"git add <fichier>...\\\" pour inclure dans ce qui sera validé)\\n\\t.bash_history\\n\\t.bash_logout\\n\\t.bashrc\\n\\t.cache/\\n\\t.config/\\n\\t.face\\n\\t.face.icon\\n\\t.gitconfig\\n\\t.local/\\n\\t.mozilla/\\n\\t.profile\\n\\t.ssh/\\n\\t.sudo_as_admin_successful\\n\\t\\\"T\\\\303\\\\251l\\\\303\\\\251chargements/\\\"\\n\\tsmart_irrigation/\\n\\naucune modification ajoutée à la validation mais des fichiers non suivis sont présents (utilisez \\\"git add\\\" pour les suivre)\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}"
+  ],
+  "history_context": "{\"command\":\"git config --global user.name \\\"macModa\\\"\",\"pwd\":\"/home/jesselee\",\"exit_code\":0,\"git_branch\":\"main\",\"start_ts\":\"2025-11-06T17:33:10.234816309\"}\n{\"command\":\"git push -u origin main\",\"pwd\":\"/home/jesselee\",\"exit_code\":1,\"git_branch\":\"main\",\"start_ts\":\"2025-11-06T17:33:15.276435289\"}\n{\"command\":\"git status\",\"pwd\":\"/home/jesselee\",\"exit_code\":0,\"git_branch\":\"main\",\"start_ts\":\"2025-11-06T17:33:31.987623476\"}\n{\"command\":\"git commit -m \\\"Initial commit\\\"\",\"pwd\":\"/home/jesselee\",\"exit_code\":0,\"git_branch\":\"main\",\"start_ts\":\"2025-11-06T17:33:37.497202630\"}",
+  "system_context": "{\"os\":{\"category\":\"Linux\",\"distribution\":\"Debian GNU/Linux\"},\"shell_name\":\"bash\",\"shell_version\":\"5.2.37(1)-release\"}",
+  "rejected_suggestions": [],
+  "prefix": null
+}
+[2025-11-06 18:42:05,152]: Response { url: "https://app.warp.dev/analytics/block", status: 200, headers: {"content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net www.googletagmanager.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; img-src 'self' data: fonts.gstatic.com *.googleusercontent.com avatars.githubusercontent.com www.googletagmanager.com forms.hsforms.com track.hubspot.com *.reddit.com; object-src 'none'; frame-src 'self' *.warp.dev https://www.recaptcha.net/recaptcha/ https://recaptcha.google.com/recaptcha/; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.warp.dev securetoken.googleapis.com apis.google.com www.googletagmanager.com cdn.jsdelivr.net *.verisoul.ai js.hs-scripts.com js.hscollectedforms.net js.hs-banner.com js.hs-analytics.net *.mountain.com *.tvads.ai https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.cn/recaptcha/ *.redditstatic.com *.reddit.com pixel.byspotify.com; worker-src 'self' blob: data:; report-uri /csp-report; connect-src 'self' https: wss: securetoken.googleapis.com api.rudderstack.com http://localhost:9277; frame-ancestors 'self'", "content-type": "application/json; charset=utf-8", "set-cookie": "rl_anonymous_id=ea1213db-0bf3-4417-97da-e52924415c47; Path=/; Domain=warp.dev; Max-Age=31536000", "x-frame-options": "DENY", "content-length": "4", "date": "Thu, 06 Nov 2025 17:42:05 GMT", "server": "Google Frontend", "x-cloud-trace-context": "64a7d0d6618df8620681711c76966bc9/10254860260148574463", "traceparent": "00-64a7d0d6618df8620681711c76966bc9-8e509512f36cf8ff-00", "via": "1.1 google", "x-xss-protection": "1; mode=block", "cross-origin-opener-policy": "same-origin-allow-popups", "permissions-policy": "camera=(), microphone=(), geolocation=()", "referrer-policy": "no-referrer", "cross-origin-embedder-policy": "unsafe-none", "x-content-type-options": "nosniff", "strict-transport-security": "max-age=31536000; includeSubDomains", "cross-origin-resource-policy": "same-origin", "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"} }
+[2025-11-06 18:42:05,429]: Response { url: "https://app.warp.dev/ai/generate_am_query_suggestions", status: 200, headers: {"content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net www.googletagmanager.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; img-src 'self' data: fonts.gstatic.com *.googleusercontent.com avatars.githubusercontent.com www.googletagmanager.com forms.hsforms.com track.hubspot.com *.reddit.com; object-src 'none'; frame-src 'self' *.warp.dev https://www.recaptcha.net/recaptcha/ https://recaptcha.google.com/recaptcha/; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.warp.dev securetoken.googleapis.com apis.google.com www.googletagmanager.com cdn.jsdelivr.net *.verisoul.ai js.hs-scripts.com js.hscollectedforms.net js.hs-banner.com js.hs-analytics.net *.mountain.com *.tvads.ai https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.cn/recaptcha/ *.redditstatic.com *.reddit.com pixel.byspotify.com; worker-src 'self' blob: data:; report-uri /csp-report; connect-src 'self' https: wss: securetoken.googleapis.com api.rudderstack.com http://localhost:9277; frame-ancestors 'self'", "content-type": "application/json; charset=utf-8", "set-cookie": "rl_anonymous_id=af6b9138-db44-4d64-aa12-930a6a76fe27; Path=/; Domain=warp.dev; Max-Age=31536000", "x-frame-options": "DENY", "content-length": "68", "date": "Thu, 06 Nov 2025 17:42:05 GMT", "server": "Google Frontend", "traceparent": "00-c5a016c2033a34e70681711c76966be0-0dc7d7be80b9a5bb-00", "x-cloud-trace-context": "c5a016c2033a34e70681711c76966be0/992999456061892027", "via": "1.1 google", "x-xss-protection": "1; mode=block", "cross-origin-opener-policy": "same-origin-allow-popups", "permissions-policy": "camera=(), microphone=(), geolocation=()", "referrer-policy": "no-referrer", "cross-origin-embedder-policy": "unsafe-none", "x-content-type-options": "nosniff", "strict-transport-security": "max-age=31536000; includeSubDomains", "cross-origin-resource-policy": "same-origin", "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"} }
+[2025-11-06 18:42:05,580]: Response { url: "https://app.warp.dev/ai/generate_input_suggestions", status: 200, headers: {"content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net www.googletagmanager.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; img-src 'self' data: fonts.gstatic.com *.googleusercontent.com avatars.githubusercontent.com www.googletagmanager.com forms.hsforms.com track.hubspot.com *.reddit.com; object-src 'none'; frame-src 'self' *.warp.dev https://www.recaptcha.net/recaptcha/ https://recaptcha.google.com/recaptcha/; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.warp.dev securetoken.googleapis.com apis.google.com www.googletagmanager.com cdn.jsdelivr.net *.verisoul.ai js.hs-scripts.com js.hscollectedforms.net js.hs-banner.com js.hs-analytics.net *.mountain.com *.tvads.ai https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.cn/recaptcha/ *.redditstatic.com *.reddit.com pixel.byspotify.com; worker-src 'self' blob: data:; report-uri /csp-report; connect-src 'self' https: wss: securetoken.googleapis.com api.rudderstack.com http://localhost:9277; frame-ancestors 'self'", "content-type": "application/json; charset=utf-8", "set-cookie": "rl_anonymous_id=f2ffa0aa-d60a-4163-9358-0128e642ea4a; Path=/; Domain=warp.dev; Max-Age=31536000", "x-frame-options": "DENY", "content-length": "75", "date": "Thu, 06 Nov 2025 17:42:05 GMT", "server": "Google Frontend", "x-cloud-trace-context": "d5ba06affcd22ac40681711c76966b3f/9091136647982870088", "traceparent": "00-d5ba06affcd22ac40681711c76966b3f-7e2a349d4b8dee48-00", "via": "1.1 google", "x-xss-protection": "1; mode=block", "cross-origin-opener-policy": "same-origin-allow-popups", "permissions-policy": "camera=(), microphone=(), geolocation=()", "referrer-policy": "no-referrer", "cross-origin-embedder-policy": "unsafe-none", "x-content-type-options": "nosniff", "strict-transport-security": "max-age=31536000; includeSubDomains", "cross-origin-resource-policy": "same-origin", "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"} }
+[2025-11-06 18:42:05,634]: Response { url: "https://app.warp.dev/ai/command_info", status: 200, headers: {"content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net www.googletagmanager.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; img-src 'self' data: fonts.gstatic.com *.googleusercontent.com avatars.githubusercontent.com www.googletagmanager.com forms.hsforms.com track.hubspot.com *.reddit.com; object-src 'none'; frame-src 'self' *.warp.dev https://www.recaptcha.net/recaptcha/ https://recaptcha.google.com/recaptcha/; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.warp.dev securetoken.googleapis.com apis.google.com www.googletagmanager.com cdn.jsdelivr.net *.verisoul.ai js.hs-scripts.com js.hscollectedforms.net js.hs-banner.com js.hs-analytics.net *.mountain.com *.tvads.ai https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.cn/recaptcha/ *.redditstatic.com *.reddit.com pixel.byspotify.com; worker-src 'self' blob: data:; report-uri /csp-report; connect-src 'self' https: wss: securetoken.googleapis.com api.rudderstack.com http://localhost:9277; frame-ancestors 'self'", "content-type": "application/json; charset=utf-8", "set-cookie": "rl_anonymous_id=5313a669-0034-4aa9-ba6a-09e8dc4d653c; Path=/; Domain=warp.dev; Max-Age=31536000", "x-frame-options": "DENY", "content-length": "41", "date": "Thu, 06 Nov 2025 17:42:05 GMT", "server": "Google Frontend", "x-cloud-trace-context": "8c92838a9711fed80681711c76966607/4962325577620823488", "traceparent": "00-8c92838a9711fed80681711c76966607-44ddb8d241ec9dc0-00", "via": "1.1 google", "x-xss-protection": "1; mode=block", "cross-origin-opener-policy": "same-origin-allow-popups", "permissions-policy": "camera=(), microphone=(), geolocation=()", "referrer-policy": "no-referrer", "cross-origin-embedder-policy": "unsafe-none", "x-content-type-options": "nosniff", "strict-transport-security": "max-age=31536000; includeSubDomains", "cross-origin-resource-policy": "same-origin", "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"} }
+[2025-11-06 18:42:09,401]: Request { method: POST, url: Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("app.warp.dev")), port: None, path: "/graphql/v2", query: Some("op=MarkAcceptedIntelligentAutosuggestion"), fragment: None }, headers: {"x-warp-client-id": "warp-app", "x-warp-client-version": "v0.2025.10.29.08.12.stable_04", "x-warp-os-category": "Linux", "x-warp-os-name": "Debian GNU/Linux", "x-warp-os-version": "13", "x-warp-os-linux-kernel-version": "6.12.48+deb13-amd64", "content-type": "application/json", "authorization": Sensitive} }
+Body {
+  "query": "mutation MarkAcceptedIntelligentAutosuggestion($numAcceptedSuggestions: Int!) {\n  markAcceptedIntelligentAutosuggestion(input: {numAcceptedSuggestions: $numAcceptedSuggestions}, requestContext: {clientContext: {}, osContext: {}}) {\n    __typename\n    ... on MarkAcceptedIntelligentAutosuggestionOutput {\n      requestLimitInfo {\n        isUnlimited\n        nextRefreshTime\n        requestLimit\n        requestsUsedSinceLastRefresh\n        requestLimitRefreshDuration\n        isUnlimitedAutosuggestions\n        acceptedAutosuggestionsLimit\n        acceptedAutosuggestionsSinceLastRefresh\n        isUnlimitedVoice\n        voiceRequestLimit\n        voiceRequestsUsedSinceLastRefresh\n        voiceTokenLimit\n        voiceTokensUsedSinceLastRefresh\n        isUnlimitedCodebaseIndices\n        maxCodebaseIndices\n        maxFilesPerRepo\n        embeddingGenerationBatchSize\n        requestLimitPooling\n      }\n    }\n  }\n}\n",
+  "variables": {
+    "numAcceptedSuggestions": 1
+  },
+  "operationName": "MarkAcceptedIntelligentAutosuggestion"
+}
+[2025-11-06 18:42:09,569]: Response { url: "https://app.warp.dev/graphql/v2?op=MarkAcceptedIntelligentAutosuggestion", status: 200, headers: {"content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net www.googletagmanager.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; img-src 'self' data: fonts.gstatic.com *.googleusercontent.com avatars.githubusercontent.com www.googletagmanager.com forms.hsforms.com track.hubspot.com *.reddit.com; object-src 'none'; frame-src 'self' *.warp.dev https://www.recaptcha.net/recaptcha/ https://recaptcha.google.com/recaptcha/; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.warp.dev securetoken.googleapis.com apis.google.com www.googletagmanager.com cdn.jsdelivr.net *.verisoul.ai js.hs-scripts.com js.hscollectedforms.net js.hs-banner.com js.hs-analytics.net *.mountain.com *.tvads.ai https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.cn/recaptcha/ *.redditstatic.com *.reddit.com pixel.byspotify.com; worker-src 'self' blob: data:; report-uri /csp-report; connect-src 'self' https: wss: securetoken.googleapis.com api.rudderstack.com http://localhost:9277; frame-ancestors 'self'", "content-type": "application/json", "set-cookie": "rl_anonymous_id=390c4599-feff-434a-84f4-78fdf06140d4; Path=/; Domain=warp.dev; Max-Age=31536000", "x-frame-options": "DENY", "content-length": "704", "date": "Thu, 06 Nov 2025 17:42:09 GMT", "server": "Google Frontend", "x-cloud-trace-context": "a8932808d1afe72a0681711c769668cf/9070826002829632340", "traceparent": "00-a8932808d1afe72a0681711c769668cf-7de20c30b6096354-00", "via": "1.1 google", "x-xss-protection": "1; mode=block", "cross-origin-opener-policy": "same-origin-allow-popups", "permissions-policy": "camera=(), microphone=(), geolocation=()", "referrer-policy": "no-referrer", "cross-origin-embedder-policy": "unsafe-none", "x-content-type-options": "nosniff", "strict-transport-security": "max-age=31536000; includeSubDomains", "cross-origin-resource-policy": "same-origin", "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"} }
+[2025-11-06 18:42:11,157]: Request { method: POST, url: Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("app.warp.dev")), port: None, path: "/ai/command_info", query: None, fragment: None }, headers: {"x-warp-client-id": "warp-app", "x-warp-client-version": "v0.2025.10.29.08.12.stable_04", "x-warp-os-category": "Linux", "x-warp-os-name": "Debian GNU/Linux", "x-warp-os-version": "13", "x-warp-os-linux-kernel-version": "6.12.48+deb13-amd64", "content-type": "application/json", "authorization": Sensitive} }
+Body {
+  "command": "git add ."
+}
+[2025-11-06 18:42:12,498]: Response { url: "https://app.warp.dev/ai/command_info", status: 200, headers: {"content-security-policy": "default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net www.googletagmanager.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; img-src 'self' data: fonts.gstatic.com *.googleusercontent.com avatars.githubusercontent.com www.googletagmanager.com forms.hsforms.com track.hubspot.com *.reddit.com; object-src 'none'; frame-src 'self' *.warp.dev https://www.recaptcha.net/recaptcha/ https://recaptcha.google.com/recaptcha/; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.warp.dev securetoken.googleapis.com apis.google.com www.googletagmanager.com cdn.jsdelivr.net *.verisoul.ai js.hs-scripts.com js.hscollectedforms.net js.hs-banner.com js.hs-analytics.net *.mountain.com *.tvads.ai https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.cn/recaptcha/ *.redditstatic.com *.reddit.com pixel.byspotify.com; worker-src 'self' blob: data:; report-uri /csp-report; connect-src 'self' https: wss: securetoken.googleapis.com api.rudderstack.com http://localhost:9277; frame-ancestors 'self'", "content-type": "application/json; charset=utf-8", "set-cookie": "rl_anonymous_id=0f912dea-23c0-4d24-843c-13979367e14f; Path=/; Domain=warp.dev; Max-Age=31536000", "x-frame-options": "DENY", "content-length": "41", "date": "Thu, 06 Nov 2025 17:42:12 GMT", "server": "Google Frontend", "traceparent": "00-af5cf41e3e9196cb0681711c76966aa3-34197c3cc934d624-00", "x-cloud-trace-context": "af5cf41e3e9196cb0681711c76966aa3/3754168364905584164", "via": "1.1 google", "x-xss-protection": "1; mode=block", "cross-origin-opener-policy": "same-origin-allow-popups", "permissions-policy": "camera=(), microphone=(), geolocation=()", "referrer-policy": "no-referrer", "cross-origin-embedder-policy": "unsafe-none", "x-content-type-options": "nosniff", "strict-transport-security": "max-age=31536000; includeSubDomains", "cross-origin-resource-policy": "same-origin", "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"} }
+[2025-11-06 18:42:28,859]: Request { method: POST, url: Url { scheme: "https", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("warpianwzlfqdq.dataplane.rudderstack.com")), port: None, path: "/v1/batch", query: None, fragment: None }, headers: {"x-warp-client-id": "warp-app", "x-warp-client-version": "v0.2025.10.29.08.12.stable_04", "x-warp-os-category": "Linux", "x-warp-os-name": "Debian GNU/Linux", "x-warp-os-version": "13", "x-warp-os-linux-kernel-version": "6.12.48+deb13-amd64", "authorization": Sensitive, "content-type": "application/json"} }
+Body {
+  "batch": [
+    {
+      "type": "track",
+      "userId": "ovlMGHi98Rhin6vBqehTe49Eb0z1",
+      "anonymousId": "9c358d5f-a78c-4cb1-9081-2e06aa0e253b",
+      "event": "Autosuggestion Inserted",
+      "properties": {
+        "client_id": "warp-app",
+        "payload": {
+          "buffer_length": 0,
+          "insertion_length": 10
+        },
+        "release_mode": "stable_release",
+        "tag": "v0.2025.10.29.08.12.stable_04"
+      },
+      "originalTimestamp": "2025-11-06T17:42:03.802009498Z",
+      "context": {
+        "os": {
+          "category": "Linux",
+          "linux_kernel_version": "6.12.48+deb13-amd64",
+          "name": "Debian GNU/Linux",
+          "version": "13"
+        }
+      },
+      "integrations": {
+        "Amplitude": {
+          "session_id": 1762450307
+        }
+      }
+    },
+    {
+      "type": "track",
+      "userId": "ovlMGHi98Rhin6vBqehTe49Eb0z1",
+      "anonymousId": "9c358d5f-a78c-4cb1-9081-2e06aa0e253b",
+      "event": "AgentMode.NaturalLanguageDetection.InputBufferSubmitted",
+      "properties": {
+        "client_id": "warp-app",
+        "payload": {
+          "input_type": "Shell",
+          "is_locked": false,
+          "was_lock_set_with_empty_buffer": false
+        },
+        "release_mode": "stable_release",
+        "tag": "v0.2025.10.29.08.12.stable_04"
+      },
+      "originalTimestamp": "2025-11-06T17:42:04.533638130Z",
+      "context": {
+        "os": {
+          "category": "Linux",
+          "linux_kernel_version": "6.12.48+deb13-amd64",
+          "name": "Debian GNU/Linux",
+          "version": "13"
+        }
+      },
+      "integrations": {
+        "Amplitude": {
+          "session_id": 1762450307
+        }
+      }
+    },
+    {
+      "type": "track",
+      "userId": "ovlMGHi98Rhin6vBqehTe49Eb0z1",
+      "anonymousId": "9c358d5f-a78c-4cb1-9081-2e06aa0e253b",
+      "event": "Agent Predict",
+      "properties": {
+        "client_id": "warp-app",
+        "payload": {
+          "actual_next_command_run": "git status",
+          "does_actual_command_match_history_prediction": false,
+          "does_actual_command_match_prediction": true,
+          "generate_ai_input_suggestions_request": {
+            "context_messages": [
+              "{\"input\":\"ls -al ~/.ssh\",\"output\":\"total 12\\ndrwx------  2 jesselee jesselee 4096  6 nov.  18:34 .\\ndrwx------ 17 jesselee jesselee 4096  6 nov.  18:34 ..\\n-rw-r--r--  1 jesselee jesselee  142  6 nov.  18:34 known_hosts\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}",
+              "{\"input\":\"git config user.email || true\",\"output\":\"jesssser04@gmail.com\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}",
+              "{\"input\":\"ssh-keygen -t ed25519 -C \\\"jesssser04@gmail.com\\\" -f ~/.ssh/id_ed25519 -N \\\"\\\" -q && echo \\\"OK\\\"\",\"output\":\"OK\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}",
+              "{\"input\":\"ls -l ~/.ssh && printf \\\"\\\\nPublic key:\\\\n\\\" && cat ~/.ssh/id_ed25519.pub\",\"output\":\"total 12\\n-rw------- 1 jesselee jesselee 411  6 nov.  18:39 id_ed25519\\n-rw-r--r-- 1 jesselee jesselee 102  6 nov.  18:39 id_ed25519.pub\\n-rw-r--r-- 1 jesselee jesselee 142  6 nov.  18:34 known_hosts\\n\\nPublic key:\\nssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOAmHQdzVZwO+u4djMjuNJpzRKyeoGzRdvTCFvFXe8OF jesssser04@gmail.com\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}",
+              "{\"input\":\"git push -u origin main\",\"output\":\"Énumération des objets: 3, fait.\\nDécompte des objets: 100% (3/3), fait.\\nÉcriture des objets: 100% (3/3), 221 octets | 221.00 Kio/s, fait.\\nTotal 3 (delta 0), réutilisés 0 (delta 0), réutilisés du paquet 0 (depuis 0)\\nTo github.com:macModa/farmm.git\\n * [new branch]      main -> main\\nla branche 'main' est paramétrée pour suivre 'origin/main'.\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}"
+            ],
+            "history_context": "",
+            "prefix": null,
+            "rejected_suggestions": [],
+            "system_context": "{\"os\":{\"category\":\"Linux\",\"distribution\":\"Debian GNU/Linux\"},\"shell_name\":\"bash\",\"shell_version\":\"5.2.37(1)-release\"}"
+          },
+          "generate_ai_input_suggestions_response": {
+            "ai_queries": [],
+            "commands": [
+              "git status"
+            ],
+            "most_likely_action": "git status"
+          },
+          "history_command_prediction": "",
+          "history_command_prediction_likelihood": 0.0,
+          "history_prediction_likelihood": 0.0,
+          "is_from_ai": true,
+          "request_duration_ms": 663,
+          "total_history_count": 0,
+          "was_suggestion_accepted": true
+        },
+        "release_mode": "stable_release",
+        "tag": "v0.2025.10.29.08.12.stable_04"
+      },
+      "originalTimestamp": "2025-11-06T17:42:04.533820796Z",
+      "context": {
+        "os": {
+          "category": "Linux",
+          "linux_kernel_version": "6.12.48+deb13-amd64",
+          "name": "Debian GNU/Linux",
+          "version": "13"
+        }
+      },
+      "integrations": {
+        "Amplitude": {
+          "session_id": 1762450307
+        }
+      }
+    },
+    {
+      "type": "track",
+      "userId": "ovlMGHi98Rhin6vBqehTe49Eb0z1",
+      "anonymousId": "9c358d5f-a78c-4cb1-9081-2e06aa0e253b",
+      "event": "Block Creation",
+      "properties": {
+        "client_id": "warp-app",
+        "payload": {
+          "block_finished_to_precmd_delay_ms": 51,
+          "honor_ps1_enabled": false,
+          "is_udi_enabled": true,
+          "num_output_lines": 22,
+          "num_output_lines_truncated": 0,
+          "num_secrets_redacted": 0,
+          "terminal_session_id": 176244889121628
+        },
+        "release_mode": "stable_release",
+        "tag": "v0.2025.10.29.08.12.stable_04"
+      },
+      "originalTimestamp": "2025-11-06T17:42:04.957607954Z",
+      "context": {
+        "os": {
+          "category": "Linux",
+          "linux_kernel_version": "6.12.48+deb13-amd64",
+          "name": "Debian GNU/Linux",
+          "version": "13"
+        }
+      },
+      "integrations": {
+        "Amplitude": {
+          "session_id": 1762450307
+        }
+      }
+    },
+    {
+      "type": "track",
+      "userId": "ovlMGHi98Rhin6vBqehTe49Eb0z1",
+      "anonymousId": "9c358d5f-a78c-4cb1-9081-2e06aa0e253b",
+      "event": "Autosuggestion Inserted",
+      "properties": {
+        "client_id": "warp-app",
+        "payload": {
+          "buffer_length": 0,
+          "insertion_length": 9
+        },
+        "release_mode": "stable_release",
+        "tag": "v0.2025.10.29.08.12.stable_04"
+      },
+      "originalTimestamp": "2025-11-06T17:42:09.400815475Z",
+      "context": {
+        "os": {
+          "category": "Linux",
+          "linux_kernel_version": "6.12.48+deb13-amd64",
+          "name": "Debian GNU/Linux",
+          "version": "13"
+        }
+      },
+      "integrations": {
+        "Amplitude": {
+          "session_id": 1762450307
+        }
+      }
+    },
+    {
+      "type": "track",
+      "userId": "ovlMGHi98Rhin6vBqehTe49Eb0z1",
+      "anonymousId": "9c358d5f-a78c-4cb1-9081-2e06aa0e253b",
+      "event": "Triggered Command XRay",
+      "properties": {
+        "client_id": "warp-app",
+        "payload": {
+          "trigger": "Hover"
+        },
+        "release_mode": "stable_release",
+        "tag": "v0.2025.10.29.08.12.stable_04"
+      },
+      "originalTimestamp": "2025-11-06T17:42:09.404352943Z",
+      "context": {
+        "os": {
+          "category": "Linux",
+          "linux_kernel_version": "6.12.48+deb13-amd64",
+          "name": "Debian GNU/Linux",
+          "version": "13"
+        }
+      },
+      "integrations": {
+        "Amplitude": {
+          "session_id": 1762450307
+        }
+      }
+    },
+    {
+      "type": "track",
+      "userId": "ovlMGHi98Rhin6vBqehTe49Eb0z1",
+      "anonymousId": "9c358d5f-a78c-4cb1-9081-2e06aa0e253b",
+      "event": "AgentMode.NaturalLanguageDetection.InputBufferSubmitted",
+      "properties": {
+        "client_id": "warp-app",
+        "payload": {
+          "input_type": "Shell",
+          "is_locked": false,
+          "was_lock_set_with_empty_buffer": false
+        },
+        "release_mode": "stable_release",
+        "tag": "v0.2025.10.29.08.12.stable_04"
+      },
+      "originalTimestamp": "2025-11-06T17:42:10.977410664Z",
+      "context": {
+        "os": {
+          "category": "Linux",
+          "linux_kernel_version": "6.12.48+deb13-amd64",
+          "name": "Debian GNU/Linux",
+          "version": "13"
+        }
+      },
+      "integrations": {
+        "Amplitude": {
+          "session_id": 1762450307
+        }
+      }
+    },
+    {
+      "type": "track",
+      "userId": "ovlMGHi98Rhin6vBqehTe49Eb0z1",
+      "anonymousId": "9c358d5f-a78c-4cb1-9081-2e06aa0e253b",
+      "event": "Agent Predict",
+      "properties": {
+        "client_id": "warp-app",
+        "payload": {
+          "actual_next_command_run": "git add .",
+          "does_actual_command_match_history_prediction": false,
+          "does_actual_command_match_prediction": true,
+          "generate_ai_input_suggestions_request": {
+            "context_messages": [
+              "{\"input\":\"git config user.email || true\",\"output\":\"jesssser04@gmail.com\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}",
+              "{\"input\":\"ssh-keygen -t ed25519 -C \\\"jesssser04@gmail.com\\\" -f ~/.ssh/id_ed25519 -N \\\"\\\" -q && echo \\\"OK\\\"\",\"output\":\"OK\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}",
+              "{\"input\":\"ls -l ~/.ssh && printf \\\"\\\\nPublic key:\\\\n\\\" && cat ~/.ssh/id_ed25519.pub\",\"output\":\"total 12\\n-rw------- 1 jesselee jesselee 411  6 nov.  18:39 id_ed25519\\n-rw-r--r-- 1 jesselee jesselee 102  6 nov.  18:39 id_ed25519.pub\\n-rw-r--r-- 1 jesselee jesselee 142  6 nov.  18:34 known_hosts\\n\\nPublic key:\\nssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOAmHQdzVZwO+u4djMjuNJpzRKyeoGzRdvTCFvFXe8OF jesssser04@gmail.com\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}",
+              "{\"input\":\"git push -u origin main\",\"output\":\"Énumération des objets: 3, fait.\\nDécompte des objets: 100% (3/3), fait.\\nÉcriture des objets: 100% (3/3), 221 octets | 221.00 Kio/s, fait.\\nTotal 3 (delta 0), réutilisés 0 (delta 0), réutilisés du paquet 0 (depuis 0)\\nTo github.com:macModa/farmm.git\\n * [new branch]      main -> main\\nla branche 'main' est paramétrée pour suivre 'origin/main'.\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}",
+              "{\"input\":\"git status\",\"output\":\"Sur la branche main\\nVotre branche est à jour avec 'origin/main'.\\n\\nFichiers non suivis:\\n  (utilisez \\\"git add <fichier>...\\\" pour inclure dans ce qui sera validé)\\n\\t.bash_history\\n\\t.bash_logout\\n\\t.bashrc\\n\\t.cache/\\n\\t.config/\\n\\t.face\\n\\t.face.icon\\n\\t.gitconfig\\n\\t.local/\\n\\t.mozilla/\\n\\t.profile\\n\\t.ssh/\\n\\t.sudo_as_admin_successful\\n\\t\\\"T\\\\303\\\\251l\\\\303\\\\251chargements/\\\"\\n\\tsmart_irrigation/\\n\\naucune modification ajoutée à la validation mais des fichiers non suivis sont présents (utilisez \\\"git add\\\" pour les suivre)\",\"context\":{\"pwd\":\"/home/jesselee\",\"git_branch\":\"main\",\"exit_code\":0}}"
+            ],
+            "history_context": "{\"command\":\"git config --global user.name \\\"macModa\\\"\",\"pwd\":\"/home/jesselee\",\"exit_code\":0,\"git_branch\":\"main\",\"start_ts\":\"2025-11-06T17:33:10.234816309\"}\n{\"command\":\"git push -u origin main\",\"pwd\":\"/home/jesselee\",\"exit_code\":1,\"git_branch\":\"main\",\"start_ts\":\"2025-11-06T17:33:15.276435289\"}\n{\"command\":\"git status\",\"pwd\":\"/home/jesselee\",\"exit_code\":0,\"git_branch\":\"main\",\"start_ts\":\"2025-11-06T17:33:31.987623476\"}\n{\"command\":\"git commit -m \\\"Initial commit\\\"\",\"pwd\":\"/home/jesselee\",\"exit_code\":0,\"git_branch\":\"main\",\"start_ts\":\"2025-11-06T17:33:37.497202630\"}",
+            "prefix": null,
+            "rejected_suggestions": [],
+            "system_context": "{\"os\":{\"category\":\"Linux\",\"distribution\":\"Debian GNU/Linux\"},\"shell_name\":\"bash\",\"shell_version\":\"5.2.37(1)-release\"}"
+          },
+          "generate_ai_input_suggestions_response": {
+            "ai_queries": [],
+            "commands": [
+              "git add ."
+            ],
+            "most_likely_action": "git add ."
+          },
+          "history_command_prediction": "git commit -m \"Initial commit\"",
+          "history_command_prediction_likelihood": 1.0,
+          "history_prediction_likelihood": 1.0,
+          "is_from_ai": true,
+          "request_duration_ms": 595,
+          "total_history_count": 1,
+          "was_suggestion_accepted": true
+        },
+        "release_mode": "stable_release",
+        "tag": "v0.2025.10.29.08.12.stable_04"
+      },
+      "originalTimestamp": "2025-11-06T17:42:10.977509850Z",
+      "context": {
+        "os": {
+          "category": "Linux",
+          "linux_kernel_version": "6.12.48+deb13-amd64",
+          "name": "Debian GNU/Linux",
+          "version": "13"
+        }
+      },
+      "integrations": {
+        "Amplitude": {
+          "session_id": 1762450307
+        }
+      }
+    }
+  ],
+  "context": {
+    "os": {
+      "category": "Linux",
+      "linux_kernel_version": "6.12.48+deb13-amd64",
+      "name": "Debian GNU/Linux",
+      "version": "13"
+    }
+  },
+  "originalTimestamp": "2025-11-06T17:42:28.859397139Z"
+}
+[2025-11-06 18:42:29,020]: Response { url: "https://warpianwzlfqdq.dataplane.rudderstack.com/v1/batch", status: 200, headers: {"content-type": "text/plain; charset=utf-8", "date": "Thu, 06 Nov 2025 17:42:28 GMT", "vary": "Origin", "content-length": "2"} }

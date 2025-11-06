@@ -1,0 +1,253 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Warp is an AI agent platform that lets you run multiple agents in parallel to complete any development task."/><meta name="author" content="Warp"/><meta property="og:type" content="website"/><meta property="og:url" content="https://app.warp.dev/"/><meta property="og:title" content="Warp: The Agentic Development Environment"/><meta property="og:description" content="Warp is an AI agent platform that lets you run multiple agents in parallel to complete any development task."/><meta property="og:image" content="/og-image.avif"/><meta property="og:site_name" content="Warp"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Warp: The Agentic Development Environment"/><meta name="twitter:description" content="Warp is an AI agent platform that lets you run multiple agents in parallel to complete any development task."/><meta name="twitter:image" content="/og-image.avif"/><meta name="twitter:title" content="Warp - AI Agent Platform"/><meta name="twitter:description" content="Warp is an AI agent platform that lets you run multiple agents in parallel to complete any development task."/><meta name="twitter:image" content="/og-image.avif"/><link rel="apple-touch-icon" href="/favicon.ico"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet"/><script src="https://www.recaptcha.net/recaptcha/enterprise.js"></script><script>(function () {
+        'use strict';
+        window.RudderSnippetVersion = '3.0.14';
+        var identifier = 'rudderanalytics';
+        if (!window[identifier]) {
+          window[identifier] = [];
+        }
+        var rudderanalytics = window[identifier];
+        if (Array.isArray(rudderanalytics)) {
+          if (
+            rudderanalytics.snippetExecuted === true &&
+            window.console &&
+            console.error
+          ) {
+            console.error(
+              'RudderStack JavaScript SDK snippet included more than once.'
+            );
+          } else {
+            rudderanalytics.snippetExecuted = true;
+            window.rudderAnalyticsBuildType = 'legacy';
+            
+            var sdkBaseUrl = 'https://app.warp.dev/_rs/cdn/v3';
+            var sdkName = 'rsa.min.js';
+            var scriptLoadingMode = 'async';
+            var methods = [
+              'setDefaultInstanceKey',
+              'load',
+              'ready',
+              'page',
+              'track',
+              'identify',
+              'alias',
+              'group',
+              'reset',
+              'setAnonymousId',
+              'startSession',
+              'endSession',
+              'consent',
+            ];
+            for (var i = 0; i < methods.length; i++) {
+              var method = methods[i];
+              rudderanalytics[method] = (function (methodName) {
+                return function () {
+                  if (Array.isArray(window[identifier])) {
+                    rudderanalytics.push(
+                      [methodName].concat(Array.prototype.slice.call(arguments))
+                    );
+                  } else {
+                    var _methodName;
+                    (_methodName = window[identifier][methodName]) === null ||
+                      _methodName === void 0 ||
+                      _methodName.apply(window[identifier], arguments);
+                  }
+                };
+              })(method);
+            }
+            try {
+              new Function('return import("")');
+              window.rudderAnalyticsBuildType = 'modern';
+            } catch (e) {}
+            var head =
+              document.head || document.getElementsByTagName('head')[0];
+            var body =
+              document.body || document.getElementsByTagName('body')[0];
+            window.rudderAnalyticsAddScript = function (
+              url,
+              extraAttributeKey,
+              extraAttributeVal
+            ) {
+              var scriptTag = document.createElement('script');
+              scriptTag.src = url;
+              scriptTag.setAttribute('data-loader', 'RS_JS_SDK');
+              if (extraAttributeKey && extraAttributeVal) {
+                scriptTag.setAttribute(extraAttributeKey, extraAttributeVal);
+              }
+              if (scriptLoadingMode === 'async') {
+                scriptTag.async = true;
+              } else if (scriptLoadingMode === 'defer') {
+                scriptTag.defer = true;
+              }
+              if (head) {
+                head.insertBefore(scriptTag, head.firstChild);
+              } else {
+                body.insertBefore(scriptTag, body.firstChild);
+              }
+            };
+            window.rudderAnalyticsMount = function () {
+              if (typeof globalThis === 'undefined') {
+                Object.defineProperty(
+                  Object.prototype,
+                  '__globalThis_magic__',
+                  {
+                    get: function get() {
+                      return this;
+                    },
+                    configurable: true,
+                  }
+                );
+                __globalThis_magic__.globalThis = __globalThis_magic__;
+                delete Object.prototype.__globalThis_magic__;
+              }
+              window.rudderAnalyticsAddScript(
+                ''
+                  .concat(sdkBaseUrl, '/')
+                  .concat(window.rudderAnalyticsBuildType, '/')
+                  .concat(sdkName),
+                'data-rsa-write-key',
+                '2j4keKzPOpcfLaNsHiNzmlHaThK'
+              );
+            };
+            if (
+              typeof Promise === 'undefined' ||
+              typeof globalThis === 'undefined'
+            ) {
+              window.rudderAnalyticsAddScript(
+                'https://polyfill-fastly.io/v3/polyfill.min.js?version=3.111.0&features=Symbol%2CPromise&callback=rudderAnalyticsMount'
+              );
+            } else {
+              window.rudderAnalyticsMount();
+            }
+            
+            var loadOptions = {
+              anonymousIdOptions: {
+                autoCapture: {
+                  enabled: true,
+                  source: 'segment',
+                },
+              },
+            };
+            rudderanalytics.load(
+              '2jfO1dc5oYR9MQnInafcKZ70EoB',
+              'https://app.warp.dev/_rs/api',
+              loadOptions
+            );
+            rudderanalytics.page();
+          }
+        }
+      })();</script><script id="hs-script-loader" async defer="defer" src="//js.hs-scripts.com/41605963.js"></script><script>
+      var goAppUrl = '\/assets\/client\/wasm\/stable\/v0.2025.10.29.08.12.stable_04\/';
+      var goAppVersion = 'v0.2025.10.29.08.12.stable_04';
+      var goVerisoulEnv = 'prod';
+      var goVerisoulProjectId = '27fcb93a-7693-486d-b969-a9d96f799f91';
+
+      var openBraces = '\x7b\x7b';
+      
+      window.warp_app_base_url =
+        goAppUrl && !goAppUrl.startsWith(openBraces)
+          ? goAppUrl
+          : '/assets/client/wasm/';
+      window.warp_app_version =
+        goAppVersion && !goAppVersion.startsWith(openBraces)
+          ? goAppVersion
+          : 'localdev';
+      window.verisoul_env =
+        goVerisoulEnv && !goVerisoulEnv.startsWith(openBraces)
+          ? goVerisoulEnv
+          : 'prod';
+      window.verisoul_project_id =
+        goVerisoulProjectId && !goVerisoulProjectId.startsWith(openBraces)
+          ? goVerisoulProjectId
+          : '27fcb93a-7693-486d-b969-a9d96f799f91';
+
+      if (
+        window.verisoul_env &&
+        window.verisoul_project_id &&
+        !window.verisoul_env.startsWith('%VITE_') &&
+        !window.verisoul_env.startsWith(openBraces) &&
+        !window.verisoul_project_id.startsWith('%VITE_') &&
+        !window.verisoul_project_id.startsWith(openBraces)
+      ) {
+        var script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://v.warp.dev/' + window.verisoul_env + '/bundle.js';
+        script.setAttribute('verisoul-project-id', window.verisoul_project_id);
+        document.head.appendChild(script);
+      }</script><script>!(function (e) {
+        if (e.Verisoul) return;
+        const r = [],
+          t = {},
+          o = new Proxy(t, {
+            get: (e, o) =>
+              o in t
+                ? t[o]
+                : (...e) => new Promise((t, n) => r.push([o, e, t, n])),
+            set: (e, r, o) => ((t[r] = o), !0),
+          });
+        e.Verisoul = o;
+        const n = () => {
+            Object.keys(t).length &&
+              r.splice(0).forEach(([e, r, o, n]) => {
+                try {
+                  Promise.resolve(t[e](...r)).then(o, n);
+                } catch (e) {
+                  n(e);
+                }
+              });
+          },
+          c = document.querySelector('script[verisoul-project-id]'),
+          s = () =>
+            r
+              .splice(0)
+              .forEach(([, , , e]) =>
+                e(new Error('Failed to load Verisoul SDK'))
+              );
+        if (!c) return void s();
+        c.addEventListener('load', n, { once: !0 }),
+          c.addEventListener(
+            'error',
+            () => {
+              clearInterval(i), s();
+            },
+            { once: !0 }
+          );
+        const i = setInterval(() => {
+          Object.keys(t).length && (clearInterval(i), n());
+        }, 40);
+      })(window);</script><title>Warp</title><script type="module" crossorigin src="/static/js/index.js"></script><link rel="stylesheet" crossorigin href="/static/css/index.css"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>¡P’Yó      iÕ´iÕ´HÐ±NiÕ´   ‘    O^partitionKey=%28https%2Cwarp.dev%29,:https://app.warp.dev/signup/remote?scheme=warp&state=bb172be9-3942-4b97-a9f2-a8d74f523edd&public_beta=true necko:classified 1 strongly-framed 1 security-info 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 request-method GET response-head HTTP/3 200 
+content-security-policy: default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net www.googletagmanager.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; img-src 'self' data: fonts.gstatic.com *.googleusercontent.com avatars.githubusercontent.com www.googletagmanager.com forms.hsforms.com track.hubspot.com *.reddit.com; object-src 'none'; frame-src 'self' *.warp.dev https://www.recaptcha.net/recaptcha/ https://recaptcha.google.com/recaptcha/; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.warp.dev securetoken.googleapis.com apis.google.com www.googletagmanager.com cdn.jsdelivr.net *.verisoul.ai js.hs-scripts.com js.hscollectedforms.net js.hs-banner.com js.hs-analytics.net *.mountain.com *.tvads.ai https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.cn/recaptcha/ *.redditstatic.com *.reddit.com pixel.byspotify.com; worker-src 'self' blob: data:; report-uri /csp-report; connect-src 'self' https: wss: securetoken.googleapis.com api.rudderstack.com http://localhost:9277; frame-ancestors 'self'
+content-type: text/html; charset=utf-8
+x-frame-options: DENY
+date: Thu, 06 Nov 2025 17:07:00 GMT
+server: Google Frontend
+traceparent: 00-298d9d6782db27e34e88706fd3d18359-4f88e5ed3dc26ad3-00
+x-cloud-trace-context: 298d9d6782db27e34e88706fd3d18359/5731083332935117523
+via: 1.1 google
+x-xss-protection: 1; mode=block
+cross-origin-opener-policy: same-origin-allow-popups
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: no-referrer
+cross-origin-embedder-policy: unsafe-none
+x-content-type-options: nosniff
+strict-transport-security: max-age=31536000; includeSubDomains
+cross-origin-resource-policy: same-origin
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+X-Firefox-Http3: h3
+ original-response-headers content-security-policy: default-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net www.googletagmanager.com; font-src 'self' fonts.gstatic.com cdn.jsdelivr.net; img-src 'self' data: fonts.gstatic.com *.googleusercontent.com avatars.githubusercontent.com www.googletagmanager.com forms.hsforms.com track.hubspot.com *.reddit.com; object-src 'none'; frame-src 'self' *.warp.dev https://www.recaptcha.net/recaptcha/ https://recaptcha.google.com/recaptcha/; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.warp.dev securetoken.googleapis.com apis.google.com www.googletagmanager.com cdn.jsdelivr.net *.verisoul.ai js.hs-scripts.com js.hscollectedforms.net js.hs-banner.com js.hs-analytics.net *.mountain.com *.tvads.ai https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.cn/recaptcha/ *.redditstatic.com *.reddit.com pixel.byspotify.com; worker-src 'self' blob: data:; report-uri /csp-report; connect-src 'self' https: wss: securetoken.googleapis.com api.rudderstack.com http://localhost:9277; frame-ancestors 'self'
+content-type: text/html; charset=utf-8
+x-frame-options: DENY
+date: Thu, 06 Nov 2025 17:07:00 GMT
+server: Google Frontend
+traceparent: 00-298d9d6782db27e34e88706fd3d18359-4f88e5ed3dc26ad3-00
+x-cloud-trace-context: 298d9d6782db27e34e88706fd3d18359/5731083332935117523
+via: 1.1 google
+x-xss-protection: 1; mode=block
+cross-origin-opener-policy: same-origin-allow-popups
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: no-referrer
+cross-origin-embedder-policy: unsafe-none
+x-content-type-options: nosniff
+strict-transport-security: max-age=31536000; includeSubDomains
+cross-origin-resource-policy: same-origin
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+ ctid 1 uncompressed-len 0 net-response-time-onstart 4161 net-response-time-onstop 4735   &®
